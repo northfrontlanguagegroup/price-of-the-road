@@ -1,0 +1,80 @@
+*title The Price of the Road
+*author Kevin Garcia and Cebolla
+*scene_list
+  startup
+  chapter1
+
+*create name ""
+*create family ""
+*create friend_name ""
+*create friend_gender ""
+*create f_subj "she"
+*create f_obj "her"
+*create f_poss "her"
+*create sword 5
+*create archery 5
+*create stealth 5
+*create erudition 5
+*create bold_cautious 50
+*create honor_cunning 50
+*create friendship 45
+*create gold 0
+*create interest ""
+*create interest_seed ""
+*create river_path ""
+*create river_scar false
+*create saved_by_you false
+*create miller_angry false
+*create followed_light false
+*create stone_taken false
+*create affinity_shared "none"
+*create family_debt false
+*create family_promise false
+*create soldier_favor false
+*create helped_home false
+
+*image img_village.png
+
+The village of Rillford wakes before you do.
+
+First come the sounds. A bucket knocks against the well stones. A cart wheel grinds over frozen mud on the road to the mill. Somewhere close, a rooster crows, and another answers from two gardens over. Then the smells arrive through the shutters: wood smoke, wet earth, bread from the miller's ovens, and underneath all of it the river, cold and green, the way it smells every month of the year.
+
+You lie still and listen to your home settle into its day. You are nine years old. You know every sound this village makes, and everyone here knows you by sight.
+
+*page_break Get up and see the morning
+
+Rillford sits in a bend of the river in the north of Whiterun, close enough to the forest that the trees take the first of every storm, far enough from Dragon's Bridge that most people here have never seen the capital and only know it from travelers' talk. Traders come through in the spring. Tax men come through in the autumn. Soldiers come through when the king needs them somewhere else, and they never stay long.
+
+The work goes on all year. Grain goes to the mill. Iron comes from the south road. Sick people knock at the right doors, and letters, on the rare days when letters come, are carried to the one house where they can be read aloud.
+
+Your house is one of the houses of Rillford, and your people are known by their work, the way everyone here is known.
+
+But first, your name. Everyone in Rillford will ask it before anything else.
+
+*input_text name
+
+It is your name. You have had it all your life, and you hardly think about it.
+
+*choice
+  #Say your name aloud to the empty room, to hear how it sounds.
+    You say it once, quietly, to hear how it sounds out loud. Nobody hears it but the cat. It sounds like your own name, and you like that.
+    *set bold_cautious %+5
+    *goto morning_choice_done
+  #Get straight up. Names are for other people to call.
+    You are out of bed before the name has finished being a thought. The floor is cold. There is work waiting, and no time to lie around saying your own name. Somebody will be shouting it across a yard soon enough — probably before noon.
+    *set bold_cautious %+5
+    *goto morning_choice_done
+  #Lie a moment longer and take stock of the day ahead.
+    You run through the day ahead. Chores first. Then food. Then, if there is time, the hours that belong to you. It is not a bad system. It has carried you nine years without disaster, give or take a few disasters.
+    *set bold_cautious %-5
+    *goto morning_choice_done
+
+*label morning_choice_done
+
+Your boots are cold by the door, where you left them last night. Out in the yard, your family is already up and working, and someone calls your name.
+
+In Rillford, people know each family by its work and its house: the smith's house, the farm, the healer's house, and the scribe's house by the temple. Everyone in the village can tell you which family lives in which house, and what work they do.
+
+One of those doors is yours.
+
+*finish
