@@ -1,0 +1,1842 @@
+*label village_faces
+
+Before your own door, there is the village. In Rillford, people place a child by house first and name second, and they have their expectations ready for both.
+
+Old Tam at the well, who has buried two wives and outlived one king, calls every child in Rillford by their house first and their name second, as if the name were a detail the house had added later. The miller calls you by your errands. The priest calls you by your family's bench in church, the same bench every week, shared with the families sitting around you.
+
+You do not mind. It means everyone knows where you sleep, who taught you your work, and where to bring the news for you, good or bad, when it comes.
+
+*fake_choice
+  #You mind a little. Your name is yours, and you would like it used first.
+    It is a small rebellion and you keep it to yourself. One day, you think, people will say the name first because of what the name has done, and the house second, if at all. It seems a fair ambition. It seems, at nine, entirely achievable by Tuesday.
+  #You do not mind at all. It is a kind of warmth, being placed.
+    To be known by your house is to be looked after by it. Your family feeds you, teaches you, and answers for you. There will be time enough to make your own way later. For now, being known feels good.
+  #You have started, secretly, to introduce yourself name-first to strangers and dogs.
+    Dogs accept the reform at once. Strangers, who are mostly traders and once a tax man, look briefly startled and then comply, and you walk away each time feeling you have changed something small. It is not much. At nine, it is a start.
+
+In the morning, everyone meets at the well, and that is where the village's news gets told. You have stood there a thousand times with a bucket, listening, and the listening has been an education no schoolroom could charge for: whose cow is sick, whose son is courting, whose roof, whose debt, whose baby, whose grave is being dug in the soft ground by the temple wall. The village holds its whole life in common at that well, in buckets and in talk, and a child with a bucket is easy to overlook, and learns everything.
+
+*fake_choice
+  #Your favorite well news is the travelers' news: roads, prices, wars.
+    Wars are always somewhere else, prices are always rising somewhere else, and the roads, according to the well, are always worse than they were. You have begun to suspect the well of enjoying itself. You have also begun to keep the prices in your head, in order, because nobody else your age does, and you like knowing things that other people do not.
+    *set erudition %+5
+  #Your favorite well news is the courting news, which is told in code.
+    The code is not difficult. A young man has been seen walking out with a basket that was not his, toward a house that was not his, at an hour that was not an errand's hour, and from that alone the well builds a wedding, a scandal, and three children, in that order, before the buckets are full. You are learning the code the way you learn everything: by keeping quiet and letting people forget you are there.
+  #Your favorite well news is the weather news, which is a form of warfare.
+    Every elder at the well has a system for the weather, and they argue about them every morning: last spring the miller's system predicted frost and the farm system predicted rain, and both were right, in different fields, and neither side has admitted it yet. You have no system yet. You are collecting them all, intending to keep the one that works best.
+
+*page_break Come to your own door
+
+*label home_choice
+
+Four doors in Rillford have children your age behind them, and people in the village assume they already know what each child will be like, from the house they sleep in.
+
+There is the forge house, where the door stands open in all weathers because of the heat, and the sound of the hammer starts before the bells.
+
+There is the farm at the forest edge, where the door faces the fields and the back wall faces the trees, and everyone in the house can read clouds the way other people read faces.
+
+There is the healer's house, where the door is knocked on at hours when no decent person is awake, and it is always answered.
+
+And there is the scribe's house by the temple, the quietest door on its street, where the candles burn late and the letters of other people's lives pass across the table.
+
+One of those doors is the door of your house. You have come out of it every morning of your life.
+
+*choice
+  #The forge house. Your father is Bram the smith, and your mother Edda keeps his books and his temper in the same firm hand.
+    *set family "smith"
+    *goto home_smith
+  #The farm at the forest edge. Your father Ansel and your mother Ruth work land that the forest would take back in three seasons if they let it.
+    *set family "farm"
+    *goto home_farm
+  #The healer's house. Your mother Liora cures fevers, sets bones and answers the door at any hour. Your father drives a cart on the south road and is gone most weeks.
+    *set family "herb"
+    *goto home_herb
+  #The scribe's house by the temple. Your father Cassian writes letters, deeds and records for the whole village, and your mother keeps the temple schoolroom in order.
+    *set family "scribe"
+    *goto home_scribe
+
+*label home_smith
+
+*image img_home_smith.png
+
+The forge is already hot.
+
+Your father Bram works the bellows with one arm and holds a horseshoe in the tongs with the other, and the shoe glows the color of a sunset seen through smoke. He is a wide man, and in the forge he is in charge, and everyone knows it. Sweat runs down his back. The hammer comes down in a rhythm you could set your breathing by, because for years you have.
+
+Your mother Edda sits at the tally table by the door with her ledger open and a cup of something gone cold at her elbow. Every shoe, every hinge, every plow blade that leaves this forge passes first through her book. Men argue with Bram about iron. Nobody argues with Edda about numbers — not twice, anyway.
+
+*page_break Take up your place by the bellows
+
+Your place in the morning is the small bellows, the one sized for a child's arms, and your father's rule is sized for a smith's son or daughter, which is to say it has no give in it at all.
+
+"Air," Bram says, without looking up. "Steady. Iron can tell when you are dreaming."
+
+You pump. The coals flare brighter with each stroke. The shoe goes from red to orange to a yellow so bright it hurts, and Bram turns it with the tongs the way Edda turns a page: without hurry, without waste.
+
+*fake_choice
+  #Watch your father's hands. There is a whole education in them.
+    You watch the way he turns the shoe a quarter turn before the hammer falls, the way the blow lands softer at the edge than at the heart. Nothing he does is wasted. You file it all away without knowing you are filing it.
+    *set erudition %+5
+  #Match your pumping to the hammer blows, like a game.
+    Down, breathe, down, breathe. For a while the work turns into music and the music turns into a contest with yourself, and Bram's mouth does something that on another man would be a smile.
+    *set sword %+5
+  #Ask why the shoe has to be shaped before it cools.
+    "Because cold iron will not move," Bram says. "Once it cools, it keeps the shape it has, finished or not. Hot iron can still be shaped, but it cools fast, so you have to pay attention while you work."
+    *set erudition %+5
+
+*page_break Carry the finished shoes to the rack
+
+By the time the sun clears the mill roof there are six shoes cooling on the rack and your arms ache from the work. Edda closes the ledger with a finger between the pages.
+
+"Market day," she says. "The miller's cart lost a wheel rim on the north road, and Bram has the iron for it. You will take the rim and the bill to the mill, and you will bring back what you are given, all of it, counted."
+
+She says the last part looking at you the way she looks at a page she is checking. She is not suspicious of you. She wants the count right.
+
+*choice
+  #"Yes, Mother." Take the rim and the bill and go carefully.
+    *set honor_cunning %-5
+    You wrap the bill in oilcloth against the damp and carry the rim on your shoulder. It is heavy and awkward, and the road to the mill is mud all the way. You arrive with both the rim and the bill dry, and the miller, who had been preparing an argument about the price, reads Edda's handwriting and quietly puts the argument away.
+    *set helped_home true
+    *goto home_smith_done
+  #Take the rim, and race the neighbor's dog along the north road on the way.
+    *set bold_cautious %+10
+    The dog wins. The dog always wins; it has four legs and no wheel rim on its shoulder, which feels like cheating, but the race is worth it for the way the cold air burns. You arrive at the mill out of breath and only slightly muddy, and the miller counts you, the rim, and the dog, and pays the bill while shaking his head at all three.
+    *set helped_home true
+    *goto home_smith_done
+  #Ask if you can stay and watch Bram shoe the carter's horse instead.
+    "You can watch a horse be shod when your own errand is done," Edda says, in the tone that ends discussions in three parishes. "The mill first. Then, if Bram is willing, the horse." It is not the answer you wanted. It is, you admit while shouldering the rim, a fair one. The miller pays the bill down to the last coin, because everyone pays Edda's bills down to the last coin.
+    *set helped_home true
+    *goto home_smith_done
+
+*label home_smith_done
+
+On the walk home, with the coins tied in a cloth and the empty road ahead of you, you pass the place where the forge smoke bends in the wind, and you can see your whole street at once: your house with its open door, the well, the first roofs of the village proper. It is a small world, small enough to cross before breakfast, and so far it has held everything you have ever needed.
+
+*goto home_week_smith
+
+*label home_farm
+
+*image img_home_farm.png
+
+The farm wakes up hungry and so do you.
+
+Your family's land runs in long strips from the road down to where the fields give up and the forest begins. The house stands with its face to the fields and its back to the trees, and on still nights you can hear the forest at the fence line: a branch down, a fox testing the hen run, roots pushing slowly against the boundary stones your grandfather set.
+
+Your father Ansel reads the sky before he reads anything else. This morning he stands in the yard with his head back and his eyes half closed, tasting the air like a man at a market stall.
+
+"Rain by evening," he says. "Real rain. We take the hay in today, all of it, or we feed the stack to the river."
+
+Your mother Ruth is already moving: quick, no fuss, everything she does aimed at the work.
+
+*page_break Take your place in the hay line
+
+Hay waits for no one. By the time the sun is up in earnest you are in the strip field with a fork nearly as tall as you are, turning rows while Ansel loads and Ruth binds. The work is simple and endless, and it is the same work for you as for anyone else.
+
+A mouse runs out of your row and makes for the ditch. A hawk you had not seen, because hawks arrange not to be seen, comes off the dead tree at the field's end and settles the matter in one clean drop.
+
+*fake_choice
+  #Watch the hawk until it is out of sight.
+    It climbs with its prize in no hurry at all, as if the sky were a road it owned. You stand on your fork and watch until your father clears his throat in the particular way that means the hay has noticed you stopping.
+    *set archery %+5
+  #Keep turning rows. The rain will not wait for hawks.
+    You put your head down and work. There is a satisfaction in a finished row that nobody can take from you, and by the time you look up the hawk is a speck and the row is done and your arms are singing.
+    *set bold_cautious %-5
+  #Ask your father how he knew about the rain.
+    "Knees," Ansel says, tapping his own. "And the swallows fly low, and the smoke from the mill chimney goes down instead of up, and the air smells of iron." He shrugs. "One sign on its own does not mean much. Four signs together, and you can plan your day on it."
+    *set erudition %+5
+
+*page_break Run to the boundary stones
+
+At midday Ruth sends you down the field with bread and a skin of small beer for Ansel, and on the way back you take the long path along the boundary stones, because the long path goes close to the trees and the trees are the most interesting thing in your world.
+
+The forest at noon is green and full of small sounds. Close to, it is not frightening: birds calling, something heavy moving off through the bracken, leaves and twigs shifting. The forest does not need you, and it does not care that you are there.
+
+At the third boundary stone you stop. There are marks on it that you have never noticed: cut lines, old and weathered smooth, too straight for any root or claw.
+
+*choice
+  #Run your fingers over the cut lines and try to read them.
+    *set interest_seed "books"
+    They are not letters, or not letters you know. They go down the stone in pairs, like a count of something: grain, years, dead men. You stand there longer than the errand allows, and when you finally run for the house, the lines run with you, behind your eyes.
+    *set erudition %+5
+    *goto home_farm_done
+  #Leave the marks alone and check the fence line like you were sent to do.
+    *set interest_seed "stealth"
+    You were not sent to do that either, strictly, but a checked fence is a checked fence. Two rails are down where deer have pushed through. You note the place the way Ansel would, by the broken ash sapling and the smell of the ditch, and you go home with something useful to report.
+    *set stealth %+5
+    *goto home_farm_done
+  #Climb the stone and look over the fields and the forest both.
+    *set interest_seed "sword"
+    From the top of the stone the farm is a pattern of strips and the forest is dark against it, and your house sits between the fields and the trees. From up here, you can see everything you know. Then Ruth's voice carries across two fields and reminds the lookout about dinner.
+    *set bold_cautious %+5
+    *goto home_farm_done
+
+*label home_farm_done
+
+The rain arrives at evening exactly as promised, and the hay is under cover, and Ansel looks at the sky over his cup, pleased with himself. He called the rain right, and the hay is in.
+
+"Four signs," Ruth says, and puts more bread by your hand.
+
+*goto home_week_farm
+
+*label home_herb
+
+*image img_home_herb.png
+
+Your house smells of dried herbs and the pot on the fire.
+
+Bundles hang from the beams in the front room: yarrow, feverfew, mint gone dry and sweet, and darker things in tied cloth that you are not to touch and mostly do not. Jars line the shelf your mother Liora built herself, each one labeled in her square, careful hand. A pot lives on the fire. In your house there is always a pot on the fire, because fevers, births, and men who cut themselves with axes do not send word ahead.
+
+Liora works at the long table with a mortar between her hands. She does not look up when you come in. She rarely needs to look up. Your mother keeps track of the whole house, and half the village, by ear.
+
+"You are standing in my light," she says, "and you are late for the water. In that order, fix the second one first."
+
+*page_break Fetch the water, then earn your place at the table
+
+Two buckets from the well, and your arms know the weight of every step of the path. When you come back, Liora has set out the morning's real lesson, although she would sooner die than call it a lesson: a tray of yesterday's gatherings, roots and leaves, to be sorted into what heals, what feeds, and what kills, in that order of importance.
+
+"Sort," she says. "Talk while you sort. If you are wrong I will hear it in your voice before I see it in your hands."
+
+*fake_choice
+  #Sort slowly and name each plant as you place it.
+    Root, leaf, leaf, root. The names come with their uses attached, the way your mother taught them to you: with a person. This one for old Tam's chest. This one for the miller's girl. The tray empties and Liora gives the smallest nod she owns, and from her, that nod is high praise.
+    *set erudition %+10
+  #Sort fast, to prove you can.
+    You sort fast, to show her you can. You mislay one leaf, catch yourself, and put it right before her hand moves. "Good," Liora says. "Not the speed. The catching."
+    *set stealth %+5
+  #Ask which of these you would use for a cut that will not stop bleeding.
+    She does not answer at once, which is her way of marking a question as a real one. "Pressure first, child. Press with your two hands, and keep pressing. Then we talk about leaves." You think about that for the rest of the sorting.
+    *set erudition %+5
+
+*page_break Answer the door
+
+The knock comes while the pot is still deciding to boil: three raps, fast, the knock of a person who has run. It is the carter's boy from the south road, out of breath, with word that his father's cart has thrown a wheel at the ford and the man is hurt, a leg pinned, not bad but bad enough.
+
+Liora is already moving. Bag, splints, the dark bottle, the clean cloth. She looks at you once, measuring.
+
+*choice
+  #"I am coming with you." Say it before she can refuse.
+    *set bold_cautious %+10
+    She measures a moment longer, then hands you the splint bag, which is her way of saying yes in full. At the ford you hold the carter's hand and talk to him about his horses while your mother works, and you learn what your voice is for. The man will keep the leg. On the walk home Liora says, "You did not flinch. Flinching is allowed, but you did not," and that is the whole review.
+    *set helped_home true
+    *goto home_herb_done
+  #Stay, keep the fire, and have everything ready if they bring him here.
+    *set bold_cautious %-5
+    It is the less glorious half of the work and you know, even at nine, that it is half the work there is. You bank the fire, set out water and cloth and the good lamp, and when they carry the carter in at dusk, the house is ready, everything in its place. Liora looks around the room once, at everything in its place, and something in her shoulders settles.
+    *set helped_home true
+    *goto home_herb_done
+  #Ask her to tell you exactly what she will need before she goes.
+    *set erudition %+5
+    She lists it without stopping her hands: splints, dark bottle, cloth, the thin knife, and you repeat it back and add the one thing she forgot, the strap for the splints, from the hook by the door. At the ford, when she reaches for it without looking and it is there, she says your name once, in the tone she uses for things that can be relied on.
+    *set helped_home true
+    *goto home_herb_done
+
+*label home_herb_done
+
+Your father will be home in two days with the south road on his boots, and he will ask what the house has done without him, and Liora will tell it plain, including your part. You find you are looking forward to the telling.
+
+*goto home_week_herb
+
+*label home_scribe
+
+*image img_home_scribe.png
+
+Your house is the quietest house on its street, and the quiet has a texture: paper.
+
+Your father Cassian sits at the slanted desk by the window from first light, ruling lines, ruling words into lines, copying the village into the record. Deeds, debts, marriages, the boundaries of fields, the terms of a loan of seed: if it matters in Rillford, it crosses this desk, and what he writes stays true, because his hand is steady and his memory is exact.
+
+Your mother keeps the temple schoolroom next door in order: benches straight, slates clean, the hornbooks hung by their cords, and a rod of authority that is mostly her voice. Children fear the schoolroom voice. You, who hear it across the dinner table, have made your peace with it.
+
+On the desk this morning: a deed for the miller's new storehouse, and a letter that came yesterday from Dragon's Bridge, sealed with green wax, addressed to a woman in this village who cannot read it herself.
+
+*page_break Grind the ink and earn the morning
+
+Ink does not grind itself. You work the stick in the stone dish in slow circles while Cassian reads yesterday's pages with a ruler under each line, checking every line for mistakes.
+
+"There," he says at last, and turns the page so you can see. A name, copied wrong by one letter. "A deed with a wrong name causes nothing but trouble. One wrong letter can change who owns a field. Remember that, and you will do."
+
+*fake_choice
+  #Ask what the green-sealed letter says.
+    "It says what its writer paid for it to say, to the person it was written to," Cassian says, "and when she comes, I will read it to her, and it will belong to her and not to us. What people tell a scribe stays private, ${name}. That is the whole of the trade, under the handwriting."
+    *set honor_cunning %-5
+  #Study the wrong name until you can see how it happened.
+    Two letters, near twins, and a tired hand near dark. You can see the exact moment it went wrong, the way you can see a stitch dropped in knitting. It pleases you more than it should, finding exactly where a thing went wrong.
+    *set erudition %+10
+  #Offer to copy the corrected page yourself.
+    He considers you the way he considers a doubtful word, then slides the page across. Your letters lean, but every one is correct. "Slow," Cassian says. "Correct and slow is better than neat and fast."
+    *set erudition %+5
+
+*page_break Carry the deed to the mill
+
+The deed must go to the miller before noon, and the letter's owner will come at noon to hear her letter, so the errand falls to you: the deed, sealed and tied, and a message for the miller's wife about the schoolroom hours.
+
+The street between your house and the mill is the whole village in one walk: the well, the forge with its door open and its heat rolling out, the farm carts coming down from the forest road, the smell of the miller's ovens getting stronger with every step.
+
+*choice
+  #Deliver the deed first, then the message, in proper order.
+    *set honor_cunning %-5
+    The miller turns the deed over twice, finds his boundary described to the inch and his name spelled as his mother spelled it, and grunts the grunt that from him means praise. "Your father's hand," he says, "is worth the fee." You carry the fee home, pleased with the praise.
+    *set helped_home true
+    *goto home_scribe_done
+  #Stop at the forge on the way and watch the smith work for a while.
+    *set interest_seed "sword"
+    Bram the smith is shoeing the carter's horse, and for ten minutes the deed waits in your satchel while you watch iron and animal come to an agreement. You are not late, exactly. You are, as your mother will put it at dinner, precisely as late as a boy or girl who stopped at a forge. The miller gets his deed, and you get a memory of how a shoe is seated that will stay in your hands for years.
+    *set sword %+5
+    *set helped_home true
+    *goto home_scribe_done
+  #Read the outside of the deed as you walk, sounding out the long words.
+    *set erudition %+5
+    The outside is all you allow yourself: parties, place, the date in its long form. Even that teaches you words: words for boundaries, words for owing, words for witnessing. By the mill you have three new words, and the miller, watching you untie the deed with unusual respect for the knots, says the schoolroom is wasted on some and not on you.
+    *set helped_home true
+    *goto home_scribe_done
+
+*label home_scribe_done
+
+At noon the woman comes for her letter, and you are sent out with the water jug while Cassian reads. Through the door you hear a sound that is not quite crying and not quite laughing. You fill the jug slowly, to give her privacy while she hears it.
+
+*goto home_week_scribe
+
+*label home_evening
+
+Evening comes down on Rillford like a lid on a pot, gentle and total.
+
+*if (family = "smith")
+  Supper at the forge house is eaten to the ticking of cooling iron. Bram eats a lot, the way he does after a day's work. Edda reviews the day in numbers, and your errand is in the numbers, correct to the coin, and your father looks at you over his cup and says, "The miller paid without arguing. That is your mother's handwriting and your legs," and you sit a little straighter on the bench.
+*if (family = "farm")
+  Supper at the farm is eaten with the rain drumming the roof and the hay safe under cover. Ansel tells the boundary stone story at your prompting and adds the marks you found to the family's store of knowledge, serious as a deed. "Old count-marks," he says. "Somebody counted something there, a long time before your grandfather." The fire pops. Nobody says more, and the marks stay with you into sleep.
+*if (family = "herb")
+  Supper at the healer's house is late, because the carter's wife stayed to talk, and full of the smell of the pot that never leaves the fire. Liora tells the ford story plainly, with your part in its proper place, neither bigger nor smaller than it was. "The house held," she says, and from her, that is high praise.
+*if (family = "scribe")
+  Supper at the scribe's house is eaten by candlelight with the day's pages drying on their rack like washing. Cassian tells, without names, that a letter from the capital has today made one person in this village very happy and resolved to do a difficult thing. "Your father does his work with words," your mother says, refilling his cup. He does not deny it.
+
+*if (helped_home)
+  Your part in the day is in the family's talk at supper, in its proper place, neither bigger nor smaller than it was: an errand run, a table worked, a hand lent where the house needed hands. It is a new feeling, having your work noticed and talked about, and you like it, and you mean to go on earning it.
+
+*page_break Bank the fire and take the day with you
+
+After supper there are the last chores, the ones that close a house down for the night, and you do yours in the blue hour when the village goes quiet one door at a time.
+
+*fake_choice
+  #Think about the day while you work. It was a good day, plain and whole.
+    Nothing happened today that will be sung about. You go to sleep tired and content. Most days of a life are like this one, you think, and that is not a sad thought.
+  #Wonder, not for the first time, what lies past the forest and the south road.
+    Dragon's Bridge. The king. The places letters come from and soldiers go to. They are real, your father says so or your mother does, and yet from this yard they might as well be in a story told after supper. You look at the road a moment longer than the chore requires. Then the cold gets into your sleeves and the moment passes.
+  #Listen to the village going to sleep, house by house.
+    A dog settles. A shutter closes on the mill road. The river runs on all night, as it always does. You have known these sounds since before you had words. You finish your chores, the house goes dark, and the day is done.
+
+Tomorrow, though neither of you knows it yet, you are going to meet the person who will stir up your quiet life every day for years — on purpose, and mostly for fun.
+
+*page_break Wake to a voice at the mill fence
+
+*label friend_meet
+
+*image img_friend.png
+
+The voice at the mill fence belongs to the miller's youngest, who is nine years old, has strong opinions about everything in Rillford including several things that have not happened yet, and has decided, on evidence you cannot see, that you are going to be friends.
+
+The fence is high. The miller's youngest is on the wrong side of it, which is the mill side, where the flour sacks are stacked and the wheel turns and children are forbidden for excellent reasons involving water and machinery. How the miller's youngest got there, nobody could say. How the miller's youngest intends to get back is, apparently, now your problem.
+
+"Do not get the miller," is the first thing said to you. "And do not get my mother. And do not just stand there. Pick one of the remaining options, they are all good, I have tested most of them."
+
+*choice
+  #The miller's youngest is a girl, and her name is the first problem and the least of them.
+    *set friend_gender "girl"
+    *set f_subj "she"
+    *set f_obj "her"
+    *set f_poss "her"
+    *goto friend_name_girl
+  #The miller's youngest is a boy, and his name is the first problem and the least of them.
+    *set friend_gender "boy"
+    *set f_subj "he"
+    *set f_obj "him"
+    *set f_poss "his"
+    *goto friend_name_boy
+
+*label friend_name_girl
+
+*choice
+  #Her name is Sera, and she says it like a challenge.
+    *set friend_name "Sera"
+    *goto friend_named
+  #Her name is Maren, after a grandmother nobody argues with.
+    *set friend_name "Maren"
+    *goto friend_named
+  #Her name is Tilda, and she answers to it when she feels like it.
+    *set friend_name "Tilda"
+    *goto friend_named
+
+*label friend_name_boy
+
+*choice
+  #His name is Tam, and he says it like a challenge.
+    *set friend_name "Tam"
+    *goto friend_named
+  #His name is Col, after a grandfather nobody argued with.
+    *set friend_name "Col"
+    *goto friend_named
+  #His name is Bren, and he answers to it when he feels like it.
+    *set friend_name "Bren"
+    *goto friend_named
+
+*label friend_named
+
+"${friend_name}," you say, testing it. "How did you get in there?"
+
+"I climbed the sacks. Getting in is the easy direction. Everything is easy in the direction of trouble, that is a law of the world." ${friend_name} looks at the drop on your side of the fence, then at you, with the air of a general reviewing the only soldier available. "You are going to stand on the water butt. Then I climb onto the fence, then onto your shoulders, then down. It works in my head. In my head it works beautifully."
+
+*fake_choice
+  #"And if it does not work out of your head?"
+    "Then you will have a story and I will have a limp, and we will both be richer than we are now. Stand on the butt, ${name}."
+    *set friendship %+5
+  #"The miller will see us."
+    "The miller is arguing with a cart axle and losing. We have until the axle wins. Stand on the butt, ${name}."
+    *set friendship %+5
+  #Say nothing. Go and stand on the water butt.
+    "Oh, I like you," ${friend_name} says, with real warmth. "You are the first person in this village who hears a plan all the way to the end."
+    *set friendship %+10
+
+*page_break Catch what falls
+
+It works, after a fashion: noise, movement, and one bad moment in the middle where everything is in the air.
+
+${friend_name} comes over the fence in a shower of flour dust and lands mostly on you and somewhat on the ground, and the two of you sit in the mill yard dirt looking at each other, both pleased with yourselves for surviving it.
+
+"You are bleeding," ${friend_name} says.
+
+It is a scrape on your elbow, already beading. You had not noticed. You notice now, and it begins, obediently, to hurt.
+
+*choice
+  #Wipe it on your sleeve. It is nothing.
+    *set bold_cautious %+5
+    "Nothing," ${friend_name} agrees, and then, with the gravity of a judge, "My mother will still want to see it. She can smell blood through a wall. It is her one gift and she uses it for evil, which in her case means bandages."
+    *goto friend_meet_done
+  #Show it proudly. It is a wound of war.
+    *set friendship %+5
+    ${friend_name} inspects it with the eye of a veteran. "A fence wound. My brother got one of those and talked about it for a month. I give you two days before you are tired of it, and I will be tired of it first, so we are even." But the inspection is careful, and the hand that turns your arm is gentle, and you remember both things.
+    *goto friend_meet_done
+  #Ask how often this happens, exactly.
+    *set erudition %+5
+    "The falling? Or the needing to be caught?" ${friend_name} counts on flour-white fingers. "The falling is weekly. The catching is new. You are an improvement in the system." ${friend_name} stands and offers you a hand up, solemn as a treaty. "I will catch you next time. That is the rule now. Write it down somewhere, you look like the kind who writes things down."
+    *goto friend_meet_done
+
+*label friend_meet_done
+
+By the time you have both brushed off the flour — which is to say, spread it more evenly over each other — it is settled, without either of you saying it: you are friends now, and you will see each other every day.
+
+*page_break Follow ${friend_name} through the village
+
+*label village_day
+
+${friend_name} knows every gap and shortcut in the village: behind walls, under fences, through hedges — the ways children go, not the roads.
+
+There is the gap behind the bakehouse where the warmth comes through the wall and a person can thaw their hands in winter while smelling bread they cannot afford to want. There is the gap under the granary where the mill cats keep court. There is the low place in the hedge behind the temple where the whole schoolroom can be watched, unseen, by anyone small enough and patient enough, which is to say by ${friend_name} and now by you.
+
+"This one is for emergencies," ${friend_name} says at the hedge. "Emergencies and boring sermons. I decide which is which."
+
+*choice
+  #Ask to see the granary cats first. A court should be visited properly.
+    *set interest_seed "stealth"
+    Five cats are arranged on warm sacks, and a sixth sits on a barrel apart from the rest, watching a sparrow. ${friend_name} names them all, with titles, and you learn the titles, because ${friend_name} clearly expects you to.
+    *goto village_day_two
+  #Ask to see where the soldiers stop when they come through.
+    *set interest_seed "sword"
+    It is only a worn patch by the well and a rail worn smooth by tethered horses, but ${friend_name} shows it the way guides show battlefields. "They water here. The captain stands there, where the stone is. Last spring one of them had a sword with a red stone in it, and he let me look, not touch, and I have been normal about it ever since, which is a lie, I have not."
+    *goto village_day_two
+  #Ask what is in the mill loft that is worth the fence.
+    *set interest_seed "books"
+    "Sacks, mostly. And the tally board where my father marks the grain, and his book where the real marks live." ${friend_name} lowers ${f_poss} voice. "Numbers are the only writing he respects. He says letters are for people with time, and numbers are for people with grain. I intend to learn both and be twice as dangerous."
+    *goto village_day_two
+
+*label village_day_two
+
+The tour ends, as all ${friend_name}'s tours end, at the baker's stall, where yesterday's loaves go for a price even children can sometimes meet. Between you, you have one coin's worth of nothing and a great deal of confidence.
+
+*fake_choice
+  #Haggle, politely, the way your family would approve of.
+    The baker's wife looks at your two faces and lowers the price of the small loaf to what you can pay, pretending that was its price all along. "It is stale anyway," she says, which is a lie, since it is still warm. You thank her with ceremony. She waves you off like flies, smiling.
+  #Offer to sweep the stall front in exchange for the loaf.
+    It is a fair trade and the baker's wife, who respects a fair trade, accepts before you finish the sentence. The sweeping takes four minutes. The loaf is enormous. ${friend_name} looks at you with the beginnings of a dangerous respect. "You can get food by working. Why did nobody tell me."
+  #Split the asking: one distracts, one asks, both behave perfectly.
+    The plan is flawless and entirely unnecessary, since the baker's wife has been watching you plan it with the loaf already in her hand. "For the strategists," she says, and gives it over. You eat your half in a glow of triumph that survives, barely, the knowledge that you were allowed to win.
+
+*page_break Eat the bread on the river wall
+
+You eat on the low wall above the mill race, where the water goes fast and white over the stones on its way to the wheel. Below the mill, the river widens and slows and gathers itself before the old footbridge, and beyond the footbridge are the deep pools under the alders, where the big fish are, and where children are forbidden to swim, for reasons that adults state once and do not repeat.
+
+${friend_name} looks at the pools the way you look at the road south: as a place to go later, when you are older, against everyone's advice.
+
+"When we are older," ${friend_name} says, with the air of signing a contract. "Ten is older. At ten we go to the deep pools."
+
+"At ten we will get caught," you say.
+
+"At ten," ${friend_name} says, "we will be faster."
+
+*goto market_day
+
+*label river_day
+
+*image img_river.png
+
+Three weeks later, on a hot afternoon when the whole village is at the hay, you both decide that ten has come early. The pools under the alders stand empty and green, with nobody watching.
+
+You do not swim. That is the agreement you make with yourselves, out loud, twice. You are only going to look at the big fish. Looking is not swimming. Looking is practically a lesson in nature, and lessons are allowed anywhere.
+
+The pools are better than promised. The water is clear over pale stones, and the fish hang in the current like slow birds, and under the alders it is cool and shaded, as if the heat belonged somewhere else.
+
+${friend_name} takes off ${f_poss} shoes. "Looking is better with your feet in," ${friend_name} says. "That is just science."
+
+*page_break Wade in to your ankles
+
+The cold water climbs your legs and takes your breath for a moment. Minnows investigate your toes with great seriousness. ${friend_name} finds a flat stone, and then another, and begins the construction of a stepping path out toward the deepest pool, where the biggest fish of all hangs over a white patch of gravel, motionless, ancient, the size of a forearm.
+
+"That one," ${friend_name} says quietly. "That one has seen kings."
+
+*fake_choice
+  #"How can you tell?"
+    "By the way it does not move for the likes of us. Kings and that fish. Same energy."
+  #Crouch down and watch the big fish until your legs go numb.
+    It fans its fins once, slowly, the way a hand opens. The whole pool seems arranged around it. You watch it the way you would watch something old and important.
+    *set erudition %+5
+  #Help with the stepping stones. If you are doing this, do it well.
+    Stone by stone the path grows, each one tested before it is trusted. Your engineering is sound. Your judgment, in the matter of being here at all, is another question, and the afternoon will shortly ask it.
+    *set stealth %+5
+
+*page_break Step out onto the stones
+
+The path holds. You built it well, and the afternoon is golden, and neither of you has yet learned what a wet stone can do.
+
+${friend_name} goes first, because ${friend_name} always goes first. That is how it has always been between you. Three stones. Four. The big fish, insulted by the shadow, slides away into the deep green at the pool's heart, and ${friend_name} leans, just a little, just the way you must not lean, to see where it went.
+
+The fifth stone turns under ${f_poss} foot like a plate on a table.
+
+There is no scream. There is a splash that sounds very loud in the quiet under the alders, and then ${friend_name} is in the deep pool, in the current that runs out of it toward the footbridge and the mill race beyond, and the current has ${f_obj} by the clothes and is pulling ${f_obj} downstream.
+
+${friend_name}'s head comes up once. The eyes that find yours are not joking. There is no joke left in them at all.
+
+*choice
+  #Go in after ${f_obj}. Now. There is no time to be careful and no time to be anything else.
+    *set river_path "act"
+    *set bold_cautious %+15
+    *goto river_act
+  #Run to the mill and shout that the sluice rope has snapped. It is a lie. It will bring the miller and his men running to the wheel, and the wheel men will see the pool, and the pool is what matters.
+    *set river_path "lie"
+    *set honor_cunning %+15
+    *set miller_angry true
+    *goto river_lie
+  #Run for the hay fields and get the adults. It is farther. It is the thing you were always told to do, and your legs are already moving.
+    *set river_path "help"
+    *set bold_cautious %-10
+    *goto river_help
+
+*label river_act
+
+The water is colder than cold. It is a hand around your whole body, squeezing.
+
+You do not swim so much as refuse to sink in a particular direction. The stones are slime and knives under your feet. The current takes your legs sideways and you let it, because sideways is where ${friend_name} is, going down for the second time with one hand up and open.
+
+Your hand closes on ${f_poss} wrist. Theirs closes on yours. For a moment the current holds both of you, and then your foot finds the edge of a boulder, and you brace, and haul, and scream at ${friend_name} to kick, and ${friend_name} kicks like a mule in a fence, and the two of you come up out of the deep pool onto the gravel bar in a tangle of wet clothes and river weed, coughing, shaking, alive.
+
+*page_break Sit on the gravel and shake
+
+You are bleeding again, the same elbow or its brother, and also a knee, and there is a long scratch down your forearm that will leave a pale line you will carry for years. ${friend_name} vomits river water with great dignity into the shallows and then lies back on the gravel and looks at the sky through the alders.
+
+"You came in," ${friend_name} says, when there is breath for it. "You absolute fool. You came in."
+
+*fake_choice
+  #"You would have come in for me."
+    "Yes," ${friend_name} says at once, "and I would have been right, and you are also right, and we are never doing this again until we are at least eleven." A hand comes up, weakly, and finds your sleeve and holds on.
+    *set friendship %+15
+  #"Next time, look at the fish from the bank."
+    "Next time we bring a rope, and a bell, and a written excuse." ${friend_name} turns ${f_poss} head and looks at you properly, and the look is not a joke either. "Thank you," ${friend_name} says, simply, which is a thing ${friend_name} almost never says.
+    *set friendship %+10
+  #Say nothing. Breathe. Let your hands stop shaking on their own time.
+    For a while neither of you says anything, and the river goes back to being beautiful, which seems unfair and also correct. ${friend_name}'s shoulder is against yours, wet and cold and solid, and that is the whole conversation.
+    *set friendship %+10
+
+*set saved_by_you true
+*set river_scar true
+*goto river_after
+
+*label river_lie
+
+You make up the lie as you run, out of the first thing that comes to hand.
+
+The sluice rope. If the sluice rope snaps, the mill wheel runs wild and the race floods, and every man at the mill comes at a dead run with poles and hooks, past the pools, past the alders. It is the only lie in the world that will put grown men with poles at that exact piece of river inside a minute. You know it because you have spent the summer learning the mill the way ${friend_name} taught it to you, gaps and all.
+
+"The rope!" you scream, coming through the mill yard with your wet shoes slapping. "The sluice rope has gone, the wheel is running away!"
+
+*page_break Watch the lie do its work
+
+The miller comes out of the mill like a man fired from a bow, and his two men with him, poles snatched from the wall, and they go past you and down toward the race at a run, and you run with them, and when they pass the alders and see what is actually in the deep pool, the poles are already in their hands.
+
+It takes four hands and one pole and a great deal of shouting. ${friend_name} comes out of the pool over the gravel like a drowned cat with opinions, coughing, furious, alive, and the miller looks from ${f_obj} to you, and you watch him understand the whole shape of it: the lie, the reason for the lie, and the fact that the sluice rope is hanging exactly where he left it, in perfect health.
+
+"Boy," the miller says to you. "Girl. Both of you. My office. When you can walk."
+
+*fake_choice
+  #Meet his eyes. You would do it again, and he can see that you know he knows it.
+    Something moves in the miller's face that is not quite anger and not quite its opposite. "The rope," he says heavily, "is fine. Remember that you owe me a truth the size of that lie, one day." He turns back to his men. "Get them dry. Then their mothers."
+    *set friendship %+10
+  #Apologize to the rope, the wheel, and the miller, in that order.
+    "I am sorry," you say, and you mean it in every direction at once. The miller looks at the sky. "You are not sorry," he says, "you are relieved, and so am I, and we will talk about the difference when you are dry."
+    *set friendship %+5
+  #Check ${friend_name} over first. The miller can wait ten seconds.
+    ${friend_name} is shaking too hard to stand, so you put your shoulder under ${f_poss} arm the way you have seen men carry each other off fields, and hold on. Over ${f_poss} head, the miller's expression does something complicated and settles, for now, on patience.
+    *set friendship %+15
+
+*set saved_by_you false
+*goto river_after
+
+*label river_help
+
+You run.
+
+It is the hardest run of your life. Every step takes you away from the pool, and the sound of the water gets smaller behind you, and you cannot hear splashing anymore, and you do not know what the silence means.
+
+The hay field. The first adult you reach is Ruth from the farm — no. The first adult you reach is whoever the day has placed nearest, and today it is old Tam with his cart, and Tam is seventy and deaf in one ear, and you scream yourself hoarse into the good ear, and Tam understands the word river and the word child, and those are the only two words that matter.
+
+*page_break Run back with everyone
+
+Tam's shout does what yours could not. It goes across the hay field like a horn. Men and women come out of the rows with forks still in their hands, and suddenly you are running back in a crowd, and the crowd is fast, faster than you, and you are terrified that your legs, which have already spent themselves once, will spend themselves again before the alders.
+
+They hold. You arrive as the miller's man, who heard the shout from the race path, goes into the pool on a rope with the water up to his chest and gets an arm around ${friend_name}, who has kept ${f_poss} head up by holding onto the alder root with both hands and not letting go, the way the adults always told you to, the way you were all told.
+
+${friend_name} comes out blue-lipped and shaking and immediately, before breath, before thanks, looks for you in the crowd.
+
+*fake_choice
+  #"I ran for help. I ran as fast as I could."
+    "I know," ${friend_name} says, teeth chattering. "I heard Tam's cart bell. I thought, that is ${name}, ${name} has brought the whole village." The shaking hand finds your arm. "You left. And then you came back with everyone. That is allowed. That is in the treaty."
+    *set friendship %+10
+  #Say nothing. You are crying a little and it would show.
+    ${friend_name} sees it anyway, because ${friend_name} always sees it, and does you the kindness of not naming it. "The root held," ${friend_name} says instead, conversational, as if discussing the weather. "I held the root and thought about the treaty. Article one. We catch each other. You caught me with a village. It counts."
+    *set friendship %+15
+  #"You held on. You did exactly what they always said."
+    "I had time to think," ${friend_name} says, "and mostly I thought that if I let go, you would never forgive the river, and the river does not care, and it would be a waste of a good grudge." The grin is shaky and entirely ${friend_name}'s own. "Also I was scared. But the grudge helped."
+    *set friendship %+10
+
+*set saved_by_you false
+*goto river_after
+
+*label river_after
+
+The mothers arrive fast, the way people always arrive when the news is bad.
+
+*if (saved_by_you)
+  It was your hands that brought ${friend_name} out, and everyone in the village knows it by nightfall, and people at the well look at you a little differently: less like a child, a little more like someone who can be counted on.
+*if (saved_by_you = false)
+  It was not your hands that brought ${friend_name} out, in the end, and you know it, and ${friend_name} knows it, and the village, to its credit, treats the fetching and the shouting and the lying, where lying happened, as part of the rescue and not as a footnote to it.
+
+What follows is a mess of towels, shouting, and hot drinks forced on the rescued and the rescuers alike, with adults who are furious and relieved at the same time and show both at once. The deep pools under the alders are declared forbidden until the end of time, in terms that suggest the adults know exactly how long that declaration has ever lasted.
+
+*if (river_path = "act")
+  Your scratch is washed and bound by hands that are angry and gentle in the same motion. "In after ${f_obj}," your mother says, or your father does, in the tone of a verdict. "Into a mill pool. At nine." But the binding is careful, and the hand that holds your arm steady holds it a moment longer than the binding requires, and you understand that you are in trouble, and that they are proud of you at the same time.
+*if (river_path = "lie")
+  The miller tells the story himself, at the well, that evening, and you hear your lie growing in the telling, the way stories do. "The rope," he says, to an audience of half the village, "was in perfect health. The child lied like a tax collector and saved the miller's youngest with it." He looks at you over the crowd. "The debt stands. A truth, one day, the size of that lie." You understand that you have acquired an obligation and, strangely, a reputation, in the same afternoon.
+*if (river_path = "help")
+  "Ran for help," the adults say to each other, in the hearing of both of you, and there is a nod in it that you will remember. "Did not freeze, did not jump in and make two to fish out. Ran and shouted and brought Tam, and Tam brought everyone." It is not glory. It is something steadier, and at nine years old you are not sure you wanted the steady thing, and you are also not sure you did not.
+
+*page_break Walk ${friend_name} home in the dusk
+
+You walk home in the long light, both of you damp at the edges and subdued in a way that will last until at least tomorrow.
+
+*fake_choice
+  #"We are never doing that again."
+    "Agreed," ${friend_name} says. "We are doing different stupid things from now on. Safer ones. With ropes." A pause. "I have a list."
+  #"Do you think the big fish saw all of it?"
+    "The big fish," ${friend_name} says with contempt, "saw all of it and did nothing, like a king. When I am grown I am coming back for that fish, ${name}. That is a promise and a threat and it can be both."
+  #Walk in silence, shoulder to shoulder, the way you came.
+    You walk in silence, shoulder to shoulder. Neither of you has to say anything, and neither of you has to pretend to be fine.
+
+At ${friend_name}'s door there is a pause, because neither of you wants to be the one to end the day.
+
+"Tomorrow," ${friend_name} says, "we stay out of the water. Tomorrow we investigate the hollow oak instead. It has been glowing again, the woodcutter's boy says. Well. Not glowing. He says there is a light. Well. He says his brother says."
+
+${friend_name} looks at you sideways, and the sideways look is the whole invitation, and also the whole warning.
+
+*page_break Sleep on it, if you can
+
+*goto weeks_pass
+
+*label hollow_setup
+
+The hollow oak stands at the far end of the long field, where the farmed land gives up and the real forest begins to be considered.
+
+Every child in Rillford knows the oak. As far as the oak, you are running an errand and you are allowed to be there. Past the oak, you are in the forest, where children are not supposed to go alone. The oak is hollow up the middle, hollow enough that a child can stand inside it, and on certain evenings, the woodcutter's boy swears, there is a light in the hollow that is not fireflies and not foxfire and not any light with a name.
+
+${friend_name} has been talking about it for three days. You have been not talking about it for three days, which means you have both been thinking about it for three days.
+
+*if (family = "smith")
+  You get your chance on the afternoon Bram sends you to the charcoal burners for a sack of fines. The charcoal camp is past the oak. The errand is real, the sack is real, and the hour of daylight you have in hand is more than the errand needs, and both you and Bram know it, and neither of you says so.
+*if (family = "farm")
+  You get your chance on the afternoon you are sent to bring the goats down from the top strip before dark. The goats graze where they please, and today they please to graze in the lee of the hollow oak, because goats have a perfect instinct for the exact place you are forbidden to be after dark.
+*if (family = "herb")
+  You get your chance on the afternoon Liora sends you for bark off the old willows by the stream, because a willow-bark tea needs bark and the stream path passes, at its far end, within sight of the hollow oak. "Straight there and straight back," your mother says. "The bark, ${name}. Not the scenery." She knows about the scenery. Everyone's mother knows about the scenery.
+*if (family = "scribe")
+  You get your chance on the afternoon Cassian sends you to the woodcutter's cottage with a written message about a boundary deed. The cottage stands at the forest edge. The message is real and the road home is yours to choose, and one of the roads home passes the hollow oak at exactly the hour when the light, if there is a light, would be starting.
+
+*page_break Come to the oak at dusk
+
+${friend_name} is already there.
+
+You will never know how ${friend_name} always knows. Woodcutters' boys talk, kitchen girls talk, and somehow all of it reaches ${friend_name} first.
+
+"I did not say a word to anyone," ${friend_name} says, before you can speak. "I simply happened to be here. With a lantern. And bread. In case the light took a while."
+
+The oak in the dusk is bigger than the oak in the day. The hollow is a black mouth at standing height, and the fields behind you are going blue and quiet, and the forest ahead is dark and quiet and does not look like scenery anymore.
+
+*choice
+  #Look into the hollow first, before anything else. That is what you came for.
+    *set bold_cautious %+5
+    *goto hollow_look
+  #Check the ground and the tree line first, the way a sensible person checks a room.
+    *set bold_cautious %-5
+    *goto hollow_look
+  #Ask ${friend_name} what exactly the woodcutter's boy said, word for word.
+    *set erudition %+5
+    "Word for word: his brother was coming back from the charcoal camp, late, and the oak was lit from inside like a lantern with the shutter half closed, and then it was not, and his brother ran." ${friend_name} shrugs. "His brother runs a lot. But he does not lie about running. That is how you know."
+    *goto hollow_look
+
+*label hollow_look
+
+*image img_unseen.png
+
+At first there is nothing. Dark wood, old leaves, the smell of rain that has not fallen yet.
+
+Then, deep in the hollow, at the height of your chest, a light opens.
+
+It is small. It is the color of the last moment of sunset, held still. It does not flicker the way flame flickers or drift the way foxfire drifts. It hangs still in the dark of the tree, and as you watch, it does something that no light you have ever seen has done.
+
+It turns toward you. Not brightens. Turns, the way a face turns.
+
+Beside you, ${friend_name} has gone completely silent, which has never happened before in the history of the world.
+
+*choice
+  #Step closer. Whatever it is, it knows you are here, and running from a thing that has already seen you is a poor plan.
+    *goto hollow_follow
+  #Take ${friend_name}'s sleeve and back away, slowly, the way you back away from a strange dog.
+    *goto hollow_turn
+
+*label hollow_follow
+
+*set followed_light true
+
+The light does not flee and it does not flare. As you come closer it sinks, slowly, down through the hollow of the tree, and you follow it without deciding to, the way you would follow a voice calling your name from another room.
+
+At the roots of the oak, where the tree meets the earth, the light stops. And there, in the black earth between two roots, lit by a glow that is already fading, is a stone.
+
+It is the size of a hen's egg. It is black, and smooth, and shaped by no water you know, because no stream runs here. And when the light goes out, all at once, like a snuffed candle, the dark that rushes in is total, and the stone, when your hand finds it in the dark by memory, is warm.
+
+Stones are not warm. Not at dusk, not in cold earth, not in the root shadow of an old tree.
+
+*page_break Stand in the dark with the warm stone
+
+Your heart is going like a drum at a fair. ${friend_name}'s lantern, forgotten, strikes light at last, and in its ordinary yellow glow the hollow is only a hollow again, and the stone in your hand is only a stone, except for the warmth, which stays, and stays, and does not fade the way warmth should.
+
+"What is it," ${friend_name} whispers.
+
+"I do not know."
+
+"Is it treasure? Is it a dragon's egg? Is it a saint's heart? Is it cursed? Say it is not cursed. Say it in a confident voice."
+
+*choice
+  #Take the stone. Whatever it is, it was shown to you, and leaving it feels like refusing a letter addressed to you.
+    *set stone_taken true
+    You close your hand around it. The warmth goes through your palm like a coal through cloth, steady, patient, nothing like fire. You put it in your pocket and the pocket, absurdly, feels like the most important piece of clothing you own. "If it eats me in the night," you tell ${friend_name}, "tell my family I died bravely."
+    *goto hollow_secret
+  #Leave the stone where it lies. Some things are shown to you as a warning, not an invitation.
+    *set stone_taken false
+    You take your hand back, slowly. The dark between the roots deepens around the place where the stone is. "We remember where it is," ${friend_name} says, reading you exactly. "That is enough for now." You are not sure either of you believes that, but saying it makes it easier to walk away.
+    *goto hollow_secret
+
+*label hollow_turn
+
+You back away one step, then another, keeping your eyes on the light the way you were taught to keep your eyes on a strange dog, and the light, as you retreat, does the thing you will think about for the rest of your life.
+
+It dims, slowly, the way a lamp is turned down at the end of an evening.
+
+By the time you reach the field path it is gone, and the oak is an oak, and the dusk is only dusk, and ${friend_name} is gripping your sleeve with a hand that shakes slightly, and neither of you runs, because running would admit something, and you walk home at a pace that is almost, almost dignified.
+
+*page_break Walk home not quite running
+
+"Well," ${friend_name} says at last, to the dark road. "Well. It knew we were there. You saw that. It turned."
+
+"I saw it."
+
+"And we are never telling anyone, because they will say foxfire, and it was not foxfire, and being called a liar about a true thing is worse than being quiet about it. That is my whole position."
+
+You think about the light turning, like a face, and you think that ${friend_name} is right, and also that keeping a true thing secret is its own kind of burden, though you do not yet know what it will cost you.
+
+*goto hollow_after
+
+*label hollow_secret
+
+*choice
+  #Tell ${friend_name} everything you felt, standing there in the dark. All of it, including the warmth.
+    *set affinity_shared "friend"
+    You tell it standing in the field with the lantern between you, and ${friend_name} listens the way ${friend_name} almost never listens: completely, without improving the story. "Warm," ${friend_name} repeats. "A warm stone, in cold ground, under a light that turns." A long breath. "Whatever you have started, ${name}, I am in it. That is not a decision, it is a report."
+    *set friendship %+10
+    *goto hollow_after
+  #Tell your mother or father tonight, at home, quietly, the whole of it.
+    *set affinity_shared "parent"
+    *if (family = "herb")
+      Liora listens with her hands still, which for her is shouting. At the end she is quiet a long time. "There are things in the world that are not in my jars," she says at last. "Your grandmother knew more of them than I do, and she took most of it with her. You did right to tell me. Now we watch, and we say nothing, and if it comes again, you come to me first. First, ${name}."
+    *if (family = "scribe")
+      Cassian listens the way he reads: to the end, without interrupting, with his whole attention. Then he does a thing you have never seen him do. He takes down a book he keeps on the high shelf, opens it to a page he clearly knows, reads four lines to himself, and closes it again. "There are old accounts," he says, "of lights at the roots of trees, in the years when the world was thinner. You did right to tell me. We will say no more of it tonight."
+    *if (family = "smith")
+      Bram listens with his arms folded, and Edda stops writing, which she never does. "A light in a tree is above my trade," Bram says at last, slowly. "But a thing that waits to be found is a thing with a purpose, and purposes are to be respected and watched. You did right to tell us." Edda adds, without looking up, "And if it comes again, you come home first. Home, ${name}. Before the tree."
+    *if (family = "farm")
+      Ansel listens on the step with the dark coming down, and Ruth stands in the door with her arms folded, and neither of them laughs, which you had feared, or calls it foxfire, which you had feared more. "The old people called that oak a thin place," Ansel says at last. "I thought it was a story to keep children out of the wood after dark." He looks toward the forest. "It may be both. A story can work like a fence: it keeps children out of a place. You did right to tell us."
+    *goto hollow_after
+  #Keep it to yourself. Not forever. For now. Until you understand what it was.
+    *set affinity_shared "none"
+    You say nothing at home. You answer questions about the errand, the bark, the goats, the message, with the truth — all of it except the oak, which you leave out. It is your first real secret, and you carry it quietly, and it is entirely yours.
+    *set honor_cunning %+5
+    *goto hollow_after
+
+*label hollow_after
+
+That night, the village sleeps the way it always sleeps, and you lie awake longer than you ever have, listening to it.
+
+*if (followed_light)
+  *if (stone_taken)
+    The stone is in the box where you keep your treasures, wrapped in a strip of cloth, and twice in the night you get up and put your palm against the box, and twice the warmth is there, steady as a coal under ash. Whatever has begun, it has begun quietly, and nobody else in the village knows.
+  *if (stone_taken = false)
+    You did not take the stone, and you think about it all night, turning it over and over. It is still there, in the dark between the roots, warm in cold ground. You know the way. You will always know the way. That, you understand, may be exactly what the light intended.
+*if (followed_light = false)
+  You turned away from the light, and you think about it all night. It dimmed slowly, like a lamp turned down. It will be there on other evenings. Nothing has been decided, you tell yourself — but you know that choosing not to decide is still a choice, and the knowing keeps you awake.
+*if (affinity_shared = "friend")
+  And under all of it, one comfort: ${friend_name} knows. Whatever this becomes, you are not carrying it alone.
+*if (affinity_shared = "parent")
+  And under all of it, one comfort: at home, they know, and they did not laugh, and you are glad the secret is not yours alone.
+
+*page_break Wake before the bells
+
+*goto oak_return
+
+*label soldiers
+
+*image img_soldiers.png
+
+The soldiers come through Rillford on a Thursday, which is not their usual day, and the whole village turns out to watch them and make room for them.
+
+There are thirty of them, horse and foot, with a baggage cart and a captain who rides at the front with his reins in one hand and his attention apparently on another continent. They are not an army. They are something more interesting than an army: they are a piece of the great world, passing through yours at walking pace, close enough to touch.
+
+They water the horses at the trough by the well, as soldiers have always done, and the village children gather at the exact distance that is not quite forbidden, which every child can measure to the inch and no adult can ever quite prove.
+
+${friend_name} is already there. Of course ${friend_name} is already there.
+
+"Thirty-one," ${friend_name} says. "I counted. And the captain's horse is lame in the near hind, a little, and nobody has told him, and I am deciding whether to be the one."
+
+*if (interest_seed = "sword")
+  Your eyes keep going to the swords at their hips, the way they have gone to every blade, tool and bright edge since you were old enough to look. Today there are thirty-one of them, and the looking is an education all by itself.
+*if (interest_seed = "stealth")
+  Your eyes keep going to the gaps: between the carts, behind the trough, along the wall where a person of your size could cross the whole yard unseen. You have been reading the world that way all year, and today the world has provided a parade to practice on.
+*if (interest_seed = "books")
+  Your eyes keep going to the captain's standard, and the marks on the baggage, and the sergeant's notebook, because you have been collecting marks and names all year and this is the richest harvest of them the village has ever hosted.
+
+*choice
+  #Watch the swordsmen drill while the horses drink.
+    *set interest "sword"
+    *set sword %+10
+    They are not drilling for show. Two of them work at half speed with wooden swords in the worn patch by the well, correcting each other in low voices, and it is nothing like the fights in stories. It is slower, and closer, and quieter, and the footwork is the whole of it, and you watch their feet until the pattern of it goes into your own legs like a song learned by dancing.
+    *goto soldiers_task
+  #Watch the archers check their strings and gear.
+    *set interest "archery"
+    *set archery %+10
+    An archer sits apart with his bow across his knees, serving the string with waxed thread, testing each arrow's straightness by eye down the shaft. He works the way your family works: as if the thing in his hands will one day be asked to save him, and he intends to be able to say he was fair to it. One arrow he rejects, and breaks, without sentiment, and you understand that too.
+    *goto soldiers_task
+  #Listen to the captain's sergeant talk about the capital.
+    *set interest "books"
+    *set erudition %+10
+    The sergeant has an audience of elders and is giving them the news like a man dealing cards: the king's health, a tax argued over in Dragon's Bridge, a bridge washed out on the north road, a name that makes the elders look at each other. You memorize the names you do not understand, to ask about later. News is worth keeping, and you intend to keep it.
+    *goto soldiers_task
+  #Slip closer to the baggage cart and see what an army carries.
+    *set interest "stealth"
+    *set stealth %+10
+    Salt pork in barrels. Rope in coils like sleeping snakes. A spare axle. A box of horseshoes, a box of nails, a surgeon's case in oiled leather, and a locked chest no bigger than a bread box with two men's initials cut into the lid. You are memorizing the chest when a hand the size of a spade closes gently on your collar and lifts you, not unkindly, clear of the cart. "Eyes are free," the baggage man says. "Hands are rent. Mind the difference and you will live long."
+    *goto soldiers_task
+
+*label soldiers_task
+
+The captain's horse is, as ${friend_name} diagnosed, slightly lame, and the captain, dismounting at the trough, sees it himself a moment later and looks around for the smith.
+
+*if (family = "smith")
+  He looks around for the smith, and the smith is your father, and the whole street knows where this errand lands before Bram has even wiped his hands. It lands on you, running home with the message at a speed that turns heads, and arriving back with your father and his shoeing box while the captain watches his horse being handled by a man who talks to it first.
+*if (family != "smith")
+  Word goes for Bram the smith, and half the street's children run with the message for the pleasure of running, and you are among them, because a lame captain's horse is the best theatre the month has offered.
+
+*page_break Hold the captain's horse
+
+You are the one the captain's groom hands the rein to. You will think about this for weeks. The horse is enormous, tired, and professionally uninterested in you, and the rein is warm from the groom's hand.
+
+"Hold him, do not tie him," the groom says. "If he spooks, let the rein slide. A horse is worth more than your fingers, no offense to your fingers."
+
+*if (river_scar)
+  While Bram works, the captain looks down at the pale line of the scratch on your forearm, healing now. "River?" he says. You nod. "You came out of it, then," the captain says, and goes back to watching the shoeing, and you stand a fraction straighter.
+
+*choice
+  #Hold the rein exactly as told, and talk to the horse the way Bram talks to horses.
+    *set honor_cunning %-5
+    Low, steady, mostly about nothing: the weather coming, the quality of the trough water, the general excellence of standing still. The horse's ear turns toward you and stays turned, which the groom notices, and files, the way practical people file useful facts about other people.
+    *set soldier_favor true
+    *goto soldiers_done
+  #Feed the horse the apple you were saving, a piece at a time, flat on your palm.
+    *set friendship %+0
+    The apple was your afternoon. It is now the captain's horse's afternoon, and from the horse's expression this is the correct ordering of the world. The groom watches you feed the last piece with your fingers flat, the way you were taught, and says, "You have been around horses or around horse-people. It shows."
+    *set soldier_favor true
+    *goto soldiers_done
+  #Ask the groom where the company is marching to, and why.
+    *set erudition %+5
+    "North road, then west," the groom says. "Why, nobody tells me, and I do not ask." He looks at you sideways. "You are the asking kind. Asking kinds should learn letters and languages. Armies run on both, whatever the songs say."
+    *set soldier_favor false
+    *goto soldiers_done
+
+*label soldiers_done
+
+When the company marches out, the captain raises two fingers to the village in a salute that costs him nothing and is remembered for a year, and one by one they are gone into the dust of the north road.
+
+${friend_name} watches until the last of them is a speck. "They are going somewhere that matters," ${friend_name} says, "and we are staying somewhere that does not. That is the whole arrangement, and I have decided I do not accept it."
+
+"They also sleep in ditches," you say. "And their bread is worse than ours. The baker's wife said so, and she has fed both."
+
+"Details," ${friend_name} says, but ${friend_name} is smiling, and the two of you go back down the street together as the village goes back to its work.
+
+*page_break Go home as the light goes
+
+*goto harvest_home
+
+*label change_start
+
+For your house, the change comes that winter. It is not an army. It is a hurt hand, a tax bill, a fever, a letter — the small thing that arrives at a house like yours and rearranges everything.
+
+*if (family = "smith")
+  *goto change_smith
+*if (family = "farm")
+  *goto change_farm
+*if (family = "herb")
+  *goto change_herb
+*if (family = "scribe")
+  *goto change_scribe
+
+*label change_smith
+
+It happens at the forge, in the last week of the year, with a carter's horse that has a reputation and intends to keep it.
+
+The horse throws a leg as Bram is seating the last shoe, and the iron, half-seated, tears sideways, and Bram's left hand goes under the hoof as he catches himself on the anvil. It is not the worst injury a smith can take. It is not a small one. By evening the hand is wrapped to the wrist, and Edda has said the word rest in a tone that has ended arguments with grown men, and the forge, for the first time in your life, is cold in the morning.
+
+A cold forge earns nothing. A one-handed smith earns half. The tally book on the table has a column for this, because Edda plans for everything, but the column is thin.
+
+*page_break Sit with your father by the cold forge
+
+"I can hold the tongs by spring," Bram says, to the room in general. "A hand heals. Iron waits. It is the waiting that costs."
+
+*choice
+  #"Then I work the bellows and the small jobs, and we do not wait."
+    *set family_promise true
+    *set sword %+5
+    Bram looks at you for a long moment, and then he does something he has never done: he holds out the small hammer, your size, the one you have been allowed to touch but never to use on paying work. "Small jobs," he says. "Nails. Hinges. Nothing that flies, nothing that bears weight. And you will do them badly first, and we will not sell the bad ones." The forge is cold, but the room is not.
+    *goto change_done
+  #Say nothing, and go and split the kindling down to a one-handed man's needs without being asked.
+    *set family_promise true
+    You split it small and stack it close, and then you lay out the tools in the order of a morning's work, on the low bench, where a man with one good hand can reach them. Edda finds it done and stands in the door a while. "He saw," she tells Bram, in the kitchen, not quietly enough. "The child saw what was needed. That is rarer than strength."
+    *goto change_done
+  #"The carter should pay. His horse did this."
+    *set family_debt true
+    *set honor_cunning %+5
+    "The carter's horse is a horse," Bram says. "Horses do not sign contracts. The carter owes us for the shoeing, and he will pay it, and that is the size of the world, ${name}." But later you hear him say it again to himself, differently, and you learn that what is fair and what happens are not always the same thing.
+    *goto change_done
+
+*label change_farm
+
+It comes with the tax man, which is how bad news usually travels to the forest edge: on a good horse, with a clean coat, carrying paper.
+
+The harvest was saved, every strip of it, and it was still short: the wet spring had taken its share before the summer ever got a vote. The assessment on the farm is written in a hand that has never held a fork, and the number at the bottom of it is larger than the number the farm can find by winter, even with the hay sold and the goats counted twice.
+
+Ansel reads the paper three times at the table. Ruth reads it once, over his shoulder, and starts, in her head, the arithmetic that will run the house until spring.
+
+"We owe," Ansel says at last. "Not ruinously. Owe, all the same. There is a difference, and the difference is this house, and we will keep it in mind."
+
+*page_break Help your mother with the winter arithmetic
+
+The arithmetic is done aloud, at the table, with beans for counters, because Ruth believes a debt you cannot look at is a debt that owns you. Grain, seed, the goats, your father's labor hired out on the south road in the dead weeks, your labor beside it.
+
+*choice
+  #"My labor counts. Put it in the beans."
+    *set family_promise true
+    Ruth looks at you, and moves two beans across the table into the column of what the house can do, without comment, which from her is a speech. "Then it counts," she says. "Work that is named counts double. Remember you said it, because February will ask you."
+    *goto change_done
+  #Ask what happens to farms that cannot pay.
+    *set family_debt true
+    *set erudition %+5
+    "The land goes back," Ansel says. "To the lord's steward, to be let again to a man with more sons or more luck. It has happened on this road. It will not happen to this house." He says it without heat, the way he reads the sky: as a thing to be prepared for. "We prepare for it instead of fearing it. Fear does not help anyone work."
+    *goto change_done
+  #Offer your treasure box, which contains a button, a feather, and two coppers.
+    *set family_promise true
+    *set friendship %+0
+    There is a silence in which your father looks at the ceiling and your mother looks at you, and something passes between them that is almost laughter and entirely not. "The house accepts the loan of one copper," Ruth says gravely, "and will repay it with interest at the spring fair. The button and the feather the house declines, being rich in both." The copper goes into the strongbox, and you stand taller for a week.
+    *goto change_done
+
+*label change_herb
+
+It comes as a rider from the next village, in the first bad week of winter, with a name Liora knows and a message she has clearly been dreading for years without ever saying so.
+
+Fever in the mill village across the river, the real fever, the one that takes a house at a time. Their healer is dead of it, which is how it goes: the fever reaches the healer first, because the healer goes into every sick house. They are asking for Liora by name. Not for a visit. For the winter. To live there, and fight it house by house, the way it is fought.
+
+She reads the message twice. Then she begins, without a word, to pack the big bag, and the small bag, and to write in her square hand the list of what this house will need while she is gone: which is to say, while your father is on the road and the house is, in the eyes of the world, yours.
+
+"You are nine," she says, not looking up. "And I am going to treat you as if you were twelve, which is unfair, and the fever is also unfair, and between the two of you the unfairness is at least evenly spread."
+
+*page_break Learn the winter list by heart
+
+The list is long. The fire, the pot, the jars that may be touched and the jars that may not, the names of the people who will come knocking and what may be given to them and what must wait for her return, whatever they say, however they plead.
+
+*choice
+  #Repeat the list back to her, whole, until she stops correcting you.
+    *set family_promise true
+    *set erudition %+10
+    On the third telling she stops correcting. On the fourth she nods, once, and folds the list and puts it in your hands, and you understand that the paper is not the point. The point is that the list now lives in two places, and one of them is you.
+    *goto change_done
+  #"Do not go." Say it once, plainly, because it is true.
+    *set family_debt true
+    She stops packing. She comes and puts both hands on your shoulders and looks at you with the whole of her attention, which is a heavy thing to be looked at with. "If I do not go, houses die that do not have to. You will understand this when you are the one who can do the thing. Being able to help means being called on to help, ${name}. That is how it is in this family." She goes back to the bags. "And you will pay it too, one day. I am sorry, and I am not sorry."
+    *goto change_done
+  #Ask her to teach you the fever signs before she goes, all of them, now.
+    *set family_promise true
+    *set erudition %+5
+    She teaches them standing in the door with the bags at her feet: the heat that does not break, the rash like spilled wine, the thirst that water does not answer. "If it comes to this house, you do not treat it. You send for me and you keep the sick one warm and you do not be brave. Being brave is not the job here. Keeping him warm and sending word is the job."
+    *goto change_done
+
+*label change_scribe
+
+It comes in a letter, which is how bad news travels to a scribe's house: in its own medium, sealed, and impossible to argue with.
+
+The temple school is to be consolidated, says the letter, in the language officials use when they mean closed. The chapter in Dragon's Bridge has counted the children of the outlying villages and found them, on paper, too few. The schoolroom will shut at winter's end. Cassian's post as village scribe stands, but the school stipend that has kept this house comfortable goes with the school, and with it goes the extra money the house has been living on.
+
+Cassian reads the letter at the desk where he has read a thousand letters for other people. Your mother reads it standing behind him, one hand on the back of his chair, and the silence in the quiet house is a different quiet than the usual one.
+
+"The chapter gives," Cassian says at last, with an attempt at lightness that does not reach his eyes. "And the chapter takes away."
+
+*page_break Help your father inventory the schoolroom
+
+The schoolroom must be inventoried before it is surrendered: every slate, every hornbook, every bench, accounted for in Cassian's hand and signed. It is the last piece of work the room will ever ask for, and he does it the way he does everything, as if it mattered, because it does.
+
+*choice
+  #Count the hornbooks aloud and check each against the list twice.
+    *set family_promise true
+    *set erudition %+10
+    Twenty-one hornbooks, counted twice, agreeing both times. "Twenty-one, twice, and the counts agree," Cassian says. "They can close the room, ${name}. They cannot make the count false." He writes your name in the margin of the inventory, as witness, in letters as careful as any deed, and your hand shakes only a little when you make your mark beside it.
+    *goto change_done
+  #Ask him to teach you, at home, everything the school would have taught.
+    *set family_promise true
+    *set erudition %+5
+    "Everything is a large order," he says. "We will start with the half of it that fits in this house and proceed by lamplight." Your mother, from the door, says, "I will teach the other half. The school's half was never the whole of it, whatever the chapter believes." And the room, being inventoried for its death, begins, quietly, to plan its afterlife.
+    *goto change_done
+  #"It is not fair. The village children need the school."
+    *set family_debt true
+    *set honor_cunning %+5
+    "No," Cassian agrees. "It is not fair. It is arithmetic, done in an office by people counting children on paper." He turns the letter over, as if the back might contain a better world. It contains nothing. "Remember this feeling, ${name}. One day you may sit where letters like this are written. Remember the kitchen table at the other end of them."
+    *goto change_done
+
+*label change_done
+
+*page_break Carry the season in your chest
+
+The winter does what winters do. It gets into the house through the places no one can find, it makes the days short and the work long, and it teaches you something you will keep: a family holds together because everyone in it does their part of the work, in the dark if necessary.
+
+*if (family_debt)
+  The debt is on your mind all winter. You think about it a little every day, and you make a private vow, of the kind children make and adults keep, that your hands will one day be big enough to pay it off for good.
+*if (family_promise)
+  Your promise is part of every day that winter: work you said you would do, done daily. You are not always glad of it. You are always, in a way that surprises you, proud of it — quietly, without needing to show anyone.
+
+And you learn one more thing that winter, although you do not have the words for it until much later: the world outside your house is much bigger than the world inside it, and one day you will go out into it.
+
+*goto winter_dispatch
+
+*label closing
+
+*image img_closing.png
+
+Spring comes back to Rillford all at once, after the long winter.
+
+The river drops and clears. The roads dry. The first traders come up the south road with news and needles and salt, and the village shakes the winter out of its houses and stands blinking in the light, and you are, without any ceremony having been held, not quite the child you were.
+
+*if (river_path = "act")
+  The scratch on your forearm has closed into a pale line. You catch yourself, some mornings, looking at it while you work. There, it says. That is where you went into the river.
+*if (river_path = "lie")
+  *if (miller_angry)
+    The miller is still, in the formal sense, angry: he mentions the rope's health the way other men mention a debt of honor, and his men have taken to checking the sluice rope, pointedly, whenever you pass the mill, which is their joke and also his message.
+  The miller has not yet collected his truth. He mentions it the way other men mention the weather, in passing, with a look: "Fine day. Rope is healthy. All debts stand." You are beginning to understand that the debt is not a threat. He is keeping the debt between you and the mill on purpose, and one day he means to collect it.
+*if (river_path = "help")
+  Old Tam's cart bell, whenever you hear it on the road, puts you back for a moment in the hay field with your heart slamming. Tam himself has taken to calling you his runner, and telling the river story with you improved in the telling, taller and faster every time, until ${friend_name} complains that soon you will have carried the whole village on your back.
+*page_break Breathe in the spring air
+
+*if (followed_light)
+  And under the ordinary days, the other thing waits. You have thought about the light at the hollow oak every day since it happened. It has not come again. Whatever it was, it is in no hurry.
+*if (stone_taken)
+  The stone stays warm. Not hot, not glowing, nothing you could show a skeptic: just warm, in cold drawers, in the winter box, in your pocket on the days you carry it, which are more days than you admit. Once, in the worst of the winter, you held it in both hands by the fire and thought, with a clarity that frightened you, that it was warm against your hands the way a living thing is warm.
+*if (affinity_shared = "friend")
+  ${friend_name} has kept the secret perfectly, which nobody who knows ${friend_name} would believe, and which you mention to no one, because the keeping of it is itself a kind of proof.
+*if (affinity_shared = "parent")
+  At home, the oak is never discussed at the table. It is discussed in the other places: at the door, at the fire's end, in the low voice families keep for the things that matter most and explain least.
+*if (affinity_shared = "none")
+  The secret stays where you put it. Some nights you think about it before sleep. You are not lonely with it. That is the strangest part, and you keep that part secret too.
+
+*page_break Stand at the boundary of your world
+
+On the first true spring evening, you walk with ${friend_name} up the low hill behind the village, the one from which the whole of your world can be seen at once: the fields, the mill, the river bend, the forest wall, and the road, going south, going on.
+
+${friend_name} has brought bread, because ${friend_name} has become a person who plans, somewhat, in one direction.
+
+"Look at it," ${friend_name} says, with a sweep of the bread. "All of it. Ours."
+
+*choice
+  #"It is not enough," you say, and are surprised to hear it in your own voice.
+    *set bold_cautious %+10
+    ${friend_name} looks at you with delight, as at a fire catching. "There it is," ${friend_name} says. "I have been waiting for you to say it. The village is a fine place, ${name}, and it is the size of a hat. One day we are going to be too big for it, and on that day I intend to be ready, and so, apparently, do you."
+    *goto closing_two
+  #"It is enough," you say. "It is everything."
+    *set bold_cautious %-10
+    "It is everything so far," ${friend_name} says, more gently than usual. "That is a different statement, and you are allowed to change it later. Changing it later is, I believe, most of what growing up is." The bread is divided with great fairness. The river goes on shining.
+    *goto closing_two
+  #Say nothing, and look at the road until the light goes.
+    ${friend_name} knows your silences and lets this one stand. The road goes south into the blue. Somewhere down it are the places soldiers come from and letters arrive from, and one day, though neither of you says it, the road is going to be the most important thing in the picture.
+    *goto closing_two
+
+*label closing_two
+
+*if (interest = "sword")
+  This year you have watched swords the way other children watch weather. The interest has not faded with the season. It has settled, the way a tool settles into a hand that fits it.
+*if (interest = "archery")
+  This year you have learned to look at distances the way archers do: as questions with answers. The interest has not faded with the season. It has settled, quiet and exact.
+*if (interest = "books")
+  This year you have collected words and names and news the way other children collect stones. The interest has not faded with the season. You think about words, and what they can do, every day.
+*if (interest = "stealth")
+  This year you have learned the gaps in the village the way cats know them, and what armies carry, and the difference between eyes and hands. The interest has not faded with the season. You use what you learned every day, without thinking about it.
+*if (soldier_favor)
+  The captain's groom, before the company marched, pressed a worn leather cord into your hand: a horse's rein-knot, tied the army way. "For the hands," he said. You keep it with your treasures. It smells of horse and oil and elsewhere.
+
+Whatever comes next, you will meet it changed from the child who woke up at the start of this chapter: in a house with its own troubles, in a village at the bend of a river, in the north of a kingdom whose capital you have never seen.
+
+The next years will ask more of you than this year did. They will not wait until you feel ready. They will teach you a trade, and test your promises, and find out what the light at the oak was waiting for.
+
+But that is the next part of your life, and it has not been written yet.
+
+*page_break End of Part One
+
+[b]Chapter One: Origins — Part One: Childhood ends here.[/b]
+
+[i]Part Two: Adolescence will begin with the years of training, when the child of Rillford starts to become someone in particular. It has not been written yet.[/i]
+
+*ending
+
+*label home_week_smith
+
+The week settles into its shape, and the shape is the forge.
+
+On the second day, Bram lets you strike the small iron for the first time: a nail, the first thing a smith learns to make, struck true or not at all. Your first nail bends like a dog's leg. Your second is worse, because you were thinking about the first. Your third is a nail.
+
+"There," Bram says, picking it up with the tongs and dropping it in the water, where it hisses its small hiss. "You are now a danger to horseshoes everywhere. The nails of Rillford, however, should be afraid."
+
+*page_break Learn the forge's other language
+
+In the afternoons, when the big work is done, Edda teaches you the other half of the trade at the tally table: the book. Names, dates, what was made, what was charged, what is owed and by whom and since when. The whole village is in this book: every job, every debt, all of it changing week by week.
+
+"Your father thinks the ironwork is what this house will be remembered by," Edda says, guiding your hand through a column. "Iron rusts. A book can be checked, years later, by anyone. Write the date. Write it as if a stranger will read it in fifty years, because one will."
+
+*fake_choice
+  #Practice your letters on the slate until they stand up straight.
+    They lean, they fall, they stand. By the end of the week your hand aches in a new place, higher up, and your letters have begun to look like a person wrote them on purpose.
+    *set erudition %+5
+  #Ask your mother who owes the forge the most, and why.
+    "Old Tam," she says at once. "For nine years of shoeing, mending, and one gate hinge of unusual ambition. He pays in eggs, in labor, and in being Old Tam, which the book accepts as currency." She turns a page. "A debt is not always a failure, ${name}. Sometimes it is just how two houses help each other over time. Remember which kind is which."
+  #Ask if you will ever be as strong as Bram.
+    Edda considers your arms with a bookkeeper's eye. "You will be as strong as your work makes you. That is the only honest answer in this house, and you may have it for free." She closes the book. "Now the bellows. Your father's iron is waiting."
+
+By the week's end you have a blister in a new place and a nail, your third, straight and true, which Edda has put by the ledger without comment, in the place where the house keeps the things it is proud of.
+
+*goto home_evening
+
+*label home_week_farm
+
+The week settles into its shape, and the shape is the land.
+
+You learn the strips the way you learn a face: this one dries first, this one holds water and sulks, this one grows stones faster than barley and always has. Ansel walks them with you at the day's edges and teaches you their names, which are not official names. They are family names for pieces of earth: the Long One, the Widow, the Argument, the field your grandfather won off a neighbor in a bet involving a pig and a thunderstorm.
+
+"This land was here before us," Ansel says, on the Argument, which is steep and grudging. "Your grandfather built that wall. I work this field. One day you will work one of them. The land goes on either way, and the family's work goes into it, one generation after another."
+
+*page_break Work the Widow with your father
+
+The Widow is the wet strip, and the work there is drainage: clearing the ditch line with a spade that outweighs your ambitions. It is the worst work on the farm and Ansel gives it to you without apology, which you understand, even at nine, is a form of respect.
+
+*fake_choice
+  #Sing the ditch-digging song, which has one verse and it is a complaint.
+    Ansel joins in on the second complaint, in a voice like a gate hinge, and the work goes faster for the music, or for the company, and by the end of the ditch the water is moving the way water should: away.
+  #Race yourself against the shadow of the dead tree.
+    If the shadow reaches the fence post before you finish the section, the shadow wins. The shadow is undefeated in nine years. You lose gloriously, by one spadeful, and Ansel, watching, says the shadow cheats by being a shadow, and that losing to it by less each year is called growing up.
+  #Ask why the family does not just let the Widow go back to marsh.
+    "Because marsh feeds nobody, and because your grandmother drained it with her own hands the year the soldiers took the horses." Ansel leans on his spade. "Every field on this farm is a decision somebody made with their back. Letting one go is also a decision. We make it with our eyes open or not at all."
+    *set erudition %+5
+
+At the week's end, Ruth walks the strips with a basket and gives her verdict on each: this one is doing well, this one needs work, this one, the Argument, is a trial and she loves it anyway. You walk behind her carrying the basket, and you understand that she reads the fields the way other people read books, and that your family is fluent in them.
+
+*goto home_evening
+
+*label home_week_herb
+
+The week settles into its shape, and the shape is other people's troubles, arriving at the door in order of urgency.
+
+A burned hand from the bakehouse, wrapped by you under supervision, with the good salve and the clean cloth, while Liora delivers a lecture to the baker's boy on the subject of oven mitts that he will remember longer than the burn. A grandmother's cough, eased. A baby, examined, pronounced magnificent, and sent home with instructions that are mostly for the mother's nerves.
+
+You carry, fetch, hold, and hand. You learn where everything in the house lives by being the one sent for it at speed.
+
+"The bag," Liora says, in the middle of a splinting, and your hand is already in the bag, because you have begun to hear the shape of a job before she names the tool. She notices. She does not say so. The noticing is in the work she gives you next, which is harder.
+
+*page_break Gather on the stream bank with your mother
+
+On the quiet afternoon, the only quiet one, she takes you gathering: willow bark, and the first colt's-foot, and the places where the good mint will be in a month, shown to you the way other parents show property.
+
+"I know this bank the way I know my own shelves," she says. "Every plant on it, if you learn them. The stream does the watering. The sun does the rest. My part is knowing, and taking only what can be spared, and leaving the root."
+
+*fake_choice
+  #Ask which plant in the whole valley she would save first, if she could save only one.
+    She does not hesitate. "Willow. It gives pain relief, it roots where it falls, it asks nothing." A pause, while she cuts bark with her small knife.
+    *set erudition %+5
+  #Gather in silence, matching your pace to hers.
+    There is a way of working beside someone that is its own conversation. By the end of the bank your basket is full and correctly full, and Liora looks into it once and says, "Good," in the tone that means the lesson is over and was passed some time ago.
+  #Ask if she is ever frightened, answering the door at night.
+    "Every time," she says, simply. "Fear tells you it matters. Then you open the door anyway, because the person on the other side is more frightened than you are, and they need you first."
+    *set bold_cautious %+5
+
+At the week's end your father comes home from the south road with dust in his cuffs and presents in his pockets that cost almost nothing and are therefore exactly right: a shell from a river you have never seen, a button of blue glass, and three stories from the road, which take all evening to tell.
+
+*goto home_evening
+
+*label home_week_scribe
+
+The week settles into its shape, and the shape is the desk, and the village coming to the desk one matter at a time.
+
+A boundary dispute, settled by Cassian reading the deed of forty years ago aloud in the yard of the two disputants, while the whole street pretends not to listen and learns its own boundaries by heart. A letter written for the carter's wife to a son in service, dictated in a voice that keeps breaking and written down in a hand that does not. A loan of seed, recorded. A marriage, recorded. Every matter that crosses the desk goes into the record, where anyone can check it later.
+
+You sand the pages. You trim the pens. You carry finished work to the temple for the record chest, walking the way you have been taught to walk with paper: as if it were a cup filled to the brim.
+
+*page_break Sit in on the schoolroom hour
+
+On the last afternoon of the week your mother allows you to sit at the back of the schoolroom while she hears the youngest children read. The room smells of chalk dust and wool. A boy named after a king reads a sentence about a cat with deep concentration, and looks up at the end of it, proud and amazed.
+
+"That," your mother says later, walking home, "is the whole of teaching: a child getting to the end of a sentence he could not read before."
+
+*fake_choice
+  #Ask her why she keeps the rod if she never uses it.
+    "For the same reason the temple keeps a bell it rings twice a day," she says. "To mark what matters. The rod marks that this room is serious. I have struck the desk with it once in six years, and the desk, I assure you, remembers." She is almost smiling. "Fear does not teach well, ${name}. Taking the room seriously does. People mix the two up."
+  #Offer to hear the youngest ones read, next week, yourself.
+    She studies you. "You read well enough to be heard, and badly enough to remember what it costs. That is the correct qualification." It is arranged. You walk home with a new responsibility, and you are pleased about it.
+    *set erudition %+5
+  #Ask your father at supper what the oldest thing in the record chest is.
+    "A deed," Cassian says, "for the mill field, written before the temple had a stone roof. The hand is not unlike mine. A man dead two hundred years wrote it, and his words still decide where a fence goes today."
+    *set erudition %+5
+
+At the week's end, Cassian lets you write the date on a real page, at the foot of a real record, under his eye. Your letters lean. The date is true. He sands it, and blots it, and carries it to the chest himself, and you understand that your writing is now part of the village's records, in a small way.
+
+*goto home_evening
+
+*label market_day
+
+Market day comes to Rillford once a month, and for one long Saturday the village is twice its size and three times its noise.
+
+Stalls go up along the mill road before dawn: cloth from the south, pots from the kilns, a knife grinder with his wheel and his sparks, a woman selling ribbons out of a basket as if ribbons were ammunition, two farmers from over the river with cheeses the size of cart wheels, and a horse trader whose animals are all, by his account, descended from the king's own stable and merely visiting this price range as an act of charity.
+
+${friend_name} meets you at the well with the expression of a general whose army has finally been funded.
+
+"Today," ${friend_name} says, "we see everything, we price everything, and we buy nothing, because we have nothing, which makes us the most powerful people here. Nobody can cheat a person with no money. It is a perfect defense."
+
+*page_break Make the first round of the stalls
+
+The first round is for looking. This is ${friend_name}'s law, laid down with the confidence of scripture: anyone who buys on the first round is a fool, a child, or in love, and the market can tell the difference even if you cannot.
+
+You look. You look at knives you will not own for ten years and ribbons you will not own ever and a carved horse the size of your thumb that costs, the stallholder says, looking at your faces, exactly what you have, which is the oldest trick in the market and works on everyone under forty.
+
+*fake_choice
+  #Ask the knife man to show you how he tests a blade.
+    He rings it against the wheel, lightly, and the note it makes is clear and long. "A blade should sing in tune," he says. "A dull note is a crack looking for a place to happen." He lets you ring the cheapest knife yourself, and the note is true, and he nods as if you had passed something.
+    *set sword %+5
+  #Ask the ribbon woman where the cloth comes from.
+    "South," she says, "past the Bridge, past two tolls and a bishop." She unrolls a length of blue that changes color when she moves it, the way water changes in different light. "Everything here has walked farther than anyone in this village. That is part of what you are paying for, child."
+    *set erudition %+5
+  #Watch the horse trader work a farmer from over the river.
+    It is a performance in three acts: the horse is perfected, the price is mourned, the farmer's own horse is praised into worthlessness and then, in the final act, pitied into value. They shake hands looking like two men who have survived a shipwreck together. You have learned more about negotiation in ten minutes than in nine years.
+    *set honor_cunning %+5
+
+*page_break Run your family's errand
+
+Every child at market gets an errand to run, and your family's errand finds you soon enough.
+
+*if (family = "smith")
+  *goto market_smith
+*if (family = "farm")
+  *goto market_farm
+*if (family = "herb")
+  *goto market_herb
+*if (family = "scribe")
+  *goto market_scribe
+
+*label market_smith
+
+Edda's errand is iron and arithmetic: a bundle of bar iron from the south trader, to be inspected bar by bar, and a price that was agreed in a letter and will now be re-argued as a matter of honor by both parties, like a dance both of them know.
+
+You are sent ahead to find the trader and tell him the smith's wife is coming, which is the market equivalent of announcing weather.
+
+The trader, whose name is Vane and whose beard has its own tally system worked into it with small bones, receives the news with the calm of a man who has survived it before. "Then we will do the whole ceremony," he says. "She will find the flaw in the third bar. There is always a flaw in the third bar. I put it there so she can find it and we can both enjoy the morning."
+
+*page_break Watch your mother buy iron
+
+The ceremony proceeds exactly as scripted. The bars are rung, weighed, and sighted down like rifle barrels. The third bar has the flaw, a seam like a hair, and Edda's finger finds it without her eyes apparently being consulted. The price descends in steps, like a cat coming down a tree: reluctantly, and with dignity at every stage.
+
+"And the child carries the small bundle," Vane says at the end, as if it were part of the price, which, you realize, it is. "The child has the look of the house. The house's credit is good in three markets, which is more than I can say for bishops."
+
+*choice
+  #Carry the small bundle without complaint, all the way, at market pace.
+    *set helped_home true
+    It weighs what iron weighs, which is more than its size suggests, and by the forge door your arms ache the way they always ache after carrying iron. Vane's parting gift, discovered in the bundle's wrapping at home, is a single perfect nail, folded in paper, with a note in a trader's scrawl: for the apprentice. Edda reads it and puts your nail, your third nail, beside it in the place of honor, without a word.
+    *goto market_done
+  #Ask Vane, while the grown-ups finish, what the south road is like this year.
+    *set erudition %+5
+    "Long," he says, "and honest about it, which is more than the north road manages." He counts off tolls, bridges, a ford that lies about its depth, an inn where the soup can be trusted. You store it all away in your memory. "You are the collecting kind," Vane says, watching you. "The road is good to the collecting kind. The other kind has a harder time of it."
+    *goto market_done
+  #Ask if the flaw in the third bar was really put there on purpose.
+    Vane looks at you for a long moment, and then laughs, a real laugh that shakes the bones in his beard. "Tell your mother," he says, "that the apprentice asked, and that Vane said the apprentice should keep asking exactly that kind of question, and will go far or be hanged, and either way will not be bored." He refuses, smiling, to say another word on the subject.
+    *set honor_cunning %+5
+    *goto market_done
+
+*label market_farm
+
+Ansel's errand is the sale of the farm's surplus: two sacks of the good barley and a cheese of Ruth's that has a reputation extending, mysteriously, to villages you have never visited. You are sent ahead to the grain factor's stall to announce the barley, carrying a sample in a knotted cloth, which feels like carrying a letter of introduction for your whole family.
+
+The factor is a broad woman named Odila who weighs grain carefully, the way Edda keeps her numbers. She takes your sample, rubs it between her palms, bites a grain with the air of a judge, and looks at you over the stall.
+
+"Ansel's barley," she says. It is not a question. "The Argument field or the Long One?"
+
+*page_break Answer for the farm
+
+You did not know barley could be identified by field. You are learning it now, standing at her stall.
+
+*fake_choice
+  #"The Long One," you say, because it is true, and watch her face.
+    "Then it will malt well and keep better," Odila says, "and your father can stop looking modest, it does not suit the barley." She writes the farm's name in her book in a hand like a fence: straight, and meant to last. "You tell him Odila pays the good price for the Long One's barley, and the other price for the Widow's, and that he knows which is which."
+  #"Which field does it taste like?" you ask, honestly.
+    Odila laughs, delighted, and bites another grain. "That is the right question and I will answer it for free, which I do once a year." She teaches you: the Long One's barley is sweet at the back of the tongue, the Widow's is earthier, the Argument's has a green taste, like its temper. You leave her stall knowing your own farm by taste for the first time.
+    *set erudition %+10
+  #Say nothing, and let the barley speak for the farm.
+    Odila weighs your silence along with the sample and approves of both. "The quiet ones learn the prices," she says. "They watch, and they remember." She pays the deposit into your hand, coin by coin, counting aloud, because a farm's child carrying a farm's money is a thing to be done in the open.
+
+*choice
+  #Carry the deposit straight back to your father, through the crowd, hand closed on it the whole way.
+    *set honor_cunning %-5
+    *set helped_home true
+    The crowd is a river of elbows and baskets and other people's business, and you cross it like a ford, steadily, and deliver the coins into Ansel's hand with the count exact. He closes his own hand over yours for a moment, around the coins, and says, "That walk is half of farming. Getting a thing of value home safe through the world."
+    *goto market_done
+  #Stop on the way back to watch the knife grinder's sparks, just for a moment.
+    *set interest_seed "sword"
+    The sparks go up like a brief, private firework, and the knife comes off the wheel with an edge you can hear. The deposit is still in your hand when you reach Ansel, exact to the coin, but your face tells the story of the detour before your mouth can, and Ruth says, "The sparks are worth seeing once. Once is the price. Remember it."
+    *goto market_done
+  #Ask Odila, before you leave, what the farm should plant more of next year.
+    *set erudition %+5
+    "Beans," she says, without looking up from her book. "The Bridge is building, builders eat beans, and the price has risen two years running. Tell your father Odila said beans, and that Odila does not give advice, she gives weather reports." You carry the weather report home with the coins, and it is received at the table that night like a dispatch from a war.
+    *goto market_done
+
+*label market_herb
+
+Liora's errand is the stall she keeps twice a year at market, although stall is a grand word for a table, a cloth, and the most organized arrangement of jars, bundles and small paper packets in the entire market. Half the village's ailments pass across this table on market day, and the other half are described, in detail, by relatives, at length, while you wrap packets and make change and learn the true state of every household in Rillford.
+
+Your post is the change box and the wrapping paper. Your training is absolute: listen to everything, repeat nothing, and if old Henna starts describing her dreams as symptoms, fetch your mother.
+
+*page_break Work the healer's table
+
+The morning passes in a procession. The miller's shoulder. The carter's cough, which comes from the mill's dust, and the remedy is a mask of cloth that the carter will not wear, and Liora's negotiation with his wife on the subject is a small masterpiece of strategy that ends with the mask accepted as a gift for someone else, who does not exist.
+
+A woman from over the river buys the fever mixture in quantity, and does not say for whom, and Liora does not ask, and wraps an extra packet, and does not charge for it, and does not explain. You watch all of this closely. It is a language of its own, and you are determined to learn it.
+
+*fake_choice
+  #Keep the change box exact, counting back every coin aloud.
+    By midday your count has not failed once, and a trader from the south, watching you make change for a cheese with a bill of three different coins, says to Liora, "That one has the hands for your work, or for mine." Liora says, "The hands are the child's own. The work remains to be seen," which you correctly understand as pride, in her way of showing it.
+  #Ask, in a quiet moment, why the extra packet was free.
+    "Because she bought for a house that cannot be known to be sick," Liora says, "and sickness that must be hidden is doubled. The packet is the least of what that house needs, and the only part I can sell her." She ties the next bundle. "That house needs help it can ask for in secret, ${name}. Part of my work is being someone they can ask."
+    *set erudition %+5
+  #Study the labels on the jars until you can read the whole shelf by heart.
+    Twenty-three jars. You learn them in order, then out of order, then by her voice alone: fetch me the third from the left, the dark one, no, the darker. By the end of the morning your fetching has become invisible, which is the highest praise a healer's table can give.
+    *set erudition %+10
+
+*choice
+  #When the rush comes, stay at the table and keep wrapping, even when ${friend_name} appears at the corner with adventure in ${f_poss} face.
+    *set family_promise true
+    It costs you. ${friend_name} mouths a whole epic at you across the stall front, involving, you gather, a horse, a bet, and a once-only opportunity, and you shake your head, and keep wrapping, and the packets go out straight and the coins come in exact. At the end of the rush Liora looks at the table, and at you, and says, "That is the job. The adventure will keep. The job does not." And it is true, and ${friend_name}, later, forgives you in exchange for the full story of the carter's mask.
+    *goto market_done
+  #Slip away for exactly one adventure, timed by the church bell, and be back before the rush.
+    *set bold_cautious %+5
+    The adventure involves the horse trader's smallest pony and a wager you do not entirely understand, and it ends, as ${friend_name}'s adventures do, in total victory and a small crowd. You are back at the table as the bell finishes, with your apron straight, and Liora looks at you for exactly one second longer than usual, and says nothing, and you understand that she noticed, and that she is letting it pass this once.
+    *goto market_done
+  #Ask your mother, at the day's end, what the table earned, and what it cost.
+    *set erudition %+5
+    She tells you both numbers, without hesitation, because in her view a child who works a table is owed the table's truth. The earned is modest. The cost is jars, cloth, time, and one thing she names last: "Being known. Everyone who bought today will knock in the night one day, and the door will open. That is the real price of this table, and I pay it gladly, and you should know its size before you inherit it."
+    *goto market_done
+
+*label market_scribe
+
+Cassian's errand is not a stall. It is a table borrowed from the temple, set in the shade of the market cross, with a sign in his best hand: LETTERS WRITTEN, LETTERS READ, DEEDS AND ACCOUNTS. Market day is the scribe's harvest. Half the valley's business with the written word is done at this table in one day, by people who have ridden in with a year's worth of paper saved up like grain.
+
+Your post is the ink, the sand, and the carrying of finished letters to the sealed bag. Your training is the one you already know by heart: a scribe keeps what he hears to himself. Today you learn why that matters, because today everyone in the valley opens their life on this table, one letter at a time.
+
+*page_break Work the scribe's table
+
+A soldier's mother dictates a letter to a son whose regiment she cannot name, in a town she cannot pronounce, and Cassian writes it as if the direction were the simplest thing in the world, and seals it with the confidence of a man who has sent a hundred such letters to their marks by the simple method of asking every traveler. A farmer sells a field to his own brother and the deed takes an hour, because the boundary between the brothers is an old quarrel as much as a line, and Cassian walks them both through it word by word until both men can sign.
+
+You sand, you blot, you carry. You are not supposed to listen, and you repeat nothing. But you hear everything that is said at the table; you cannot help that, and keeping it to yourself is the trade.
+
+*fake_choice
+  #Keep the ink ground and the pens trimmed without being asked, all day.
+    By the afternoon your hands have learned the table's rhythm the way they learned the bellows: ahead of the need. Cassian, reaching for a pen that is already ready, pauses for half a second. He has noticed you keeping up with the table's work before being asked, and that is better than praise.
+  #Ask, in a quiet moment, whether he remembers the letters afterward.
+    "I remember the shape of them," he says. "A man confessing a debt. A woman refusing a marriage. The words leave with the letter, which is as it should be, but I remember the kind of thing it was." He trims a pen. "It is why we do not gossip, ${name}. We hear too much that is not ours."
+    *set erudition %+5
+  #Study the market cross while you work, and the old carving on its base.
+    The carving is older than the cross, which is older than the temple: a line of marks, cut in pairs, down the stone. You know those marks. You have seen their brothers on a boundary stone at the forest edge. You say nothing, and copy them onto your slate from memory at the day's end, exactly, because some things a scribe's child does by instinct.
+    *set erudition %+10
+
+*choice
+  #Deliver the sealed letters to the south trader's cart yourself, and get his mark for them.
+    *set helped_home true
+    The trader's mark is a bone tally, notched, and you check the notches against the letters twice before you hand them over, which makes the trader look at you, and then at Cassian, and then laugh. "Your table checks everything twice," he says. "Fifty letters a year I carry for this valley, and yours is the first table that audits me." The letters go south in the strongbox, under the driver's seat, where the money rides.
+    *goto market_done
+  #Ask Cassian to teach you the letter-closing forms, all of them, while the table is quiet.
+    *set erudition %+10
+    There are more closings than you knew: for a debtor, for a son, for a widow writing to a brother, for a man writing to the chapter at Dragon's Bridge in a matter where he expects to lose. "The closing is the last thing the reader sees," Cassian says. "A plain letter with a well-made closing is remembered kindly."
+    *goto market_done
+  #Watch how he handles the man who cannot pay the full fee.
+    *set honor_cunning %-5
+    The man is from over the river, and his letter is to a landlord, and it matters more than his money does, and everyone at the table knows both things. Cassian writes the letter in his best hand, at his full care, and accepts in payment a bag of beans and a promise of labor at the temple roof, recorded in the book like a fortune. "The fee is the fee," he tells you later, "and the book can record other kinds of payment too. A man who cannot pay in coin is not worth nothing, ${name}."
+    *goto market_done
+
+*label market_done
+
+The market comes down the way it went up, in reverse and at speed, and by dusk the mill road is only a road again, with a confetti of straw and cabbage leaves to show for the day the valley came to Rillford.
+
+${friend_name} finds you at the well with the air of a returning admiral. Between you, you have seen everything, priced everything, and bought, in the end, one carved wooden horse the size of a thumb, at a price that the stallholder swore was a robbery and ${friend_name} swore was a victory, both of them delighted.
+
+"You hold it," ${friend_name} says. "Your house is safer. If my father finds another horse in my box he will start charging them rent."
+
+*page_break Walk home through the market's leavings
+
+You walk home with the wooden horse in your pocket and the whole market in your head: the prices, the voices, the barley identified by field, the letters going south under a driver's seat, the world arriving in Rillford in carts and leaving again in dust.
+
+It occurs to you, on the road home, that the world does not pass Rillford by. It passes through it: one day a month at market, one letter at a time, in carts and dust and prices, and it always leaves something behind.
+
+*goto river_day
+
+*label weeks_pass
+
+The weeks after the river are strange and ordinary at the same time. Life goes on. The work does not stop for what happened at the pools.
+
+You are famous for a while. You do not enjoy it. Other children ask you to tell it, and the telling has to be managed, because the adults' version and ${friend_name}'s version and the version in your own head are three different rivers running out of the same pool.
+
+*if (river_path = "act")
+  In the adults' version, you are brave and foolish in equal measure, and the proportions are argued at the well like a recipe. In ${friend_name}'s version, you are a hero of song, and the pool was deeper, and the current had teeth. In your version, which you keep mostly to yourself, you did not decide anything: you saw ${friend_name} fall, and you were in the water before you had thought about it.
+*if (river_path = "lie")
+  In the adults' version, you are clever and wicked in equal measure, and the proportions are argued at the well like a recipe. In ${friend_name}'s version, the lie gets bigger every time it is told. In your version, which you keep mostly to yourself, you are mostly aware of how fast the lie came, how easily it came out of your mouth, and that it would be just as easy to do again.
+*if (river_path = "help")
+  In the adults' version, you have sense, which from them is the highest praise there is. In ${friend_name}'s version, you personally carried three adults and a cart to the pool. In your version, which you keep mostly to yourself, you can still hear how quiet it was on the run up the field, with no splashing to listen for, and you think about that quiet more than about the shouting afterward.
+
+*page_break Learn what the village does with a story
+
+The village does what villages do: it tells the story until nobody makes a fuss about it anymore. By the third week the river is an anecdote. By the fourth, the pools are forbidden again in the normal way, which is to say in the way that means until the next hot afternoon, and you and ${friend_name} are back to the serious business of the summer, which is extensive.
+
+The serious business includes a fort, in the angle of the granary wall, with a flag. It includes the mapping of the mill race in sections, with names. It includes a war with the children from over the river, conducted entirely by message, insult, and the occasional ambush with water buckets, under rules of chivalry that ${friend_name} invents and enforces very strictly.
+
+*fake_choice
+  #Take command of the fort's defense, such as it is.
+    Your command style is preparation: buckets filled in advance, a lookout roster, a treaty chest containing one wooden horse and absolute secrecy. The war's historians, meaning ${friend_name}, will later say the fort never fell. The fort's historians are biased, but they are also correct.
+    *set sword %+5
+  #Serve as the war's messenger, carrying terms between the camps.
+    Messages are carried at a run, under a flag of truce made from a shirt, and you learn the diplomacy of the bucket war: how to deliver an insult so it lands as entertainment, how to bring back terms without improving them, how to be trusted by both sides, which is the rarest military skill in any century.
+    *set stealth %+5
+  #Write the war's official history, on bark, in your best hand.
+    It is four pages long and deeply unfair to the enemy. It records the ambush at the granary, the treaty of the well, and the heroic conduct of the chronicler, who is mentioned more often than is strictly plausible. It is, all the same, the only history the war will ever have, because nobody else is writing one.
+    *set erudition %+5
+
+*page_break Spend a long evening on the granary roof
+
+The war ends, as wars should, in a treaty and a shared supper of stolen apples that were not, technically, stolen, having been given by the orchard keeper's daughter under terms neither side fully understood. Afterward, you and ${friend_name} sit on the granary roof in the long light, in the place where the whole village can be seen and nobody thinks to look up.
+
+"When we are grown," ${friend_name} says, in the tone of laying a foundation, "we are not staying here. I have decided about you too. You are coming."
+
+"Where are we going?"
+
+"Everywhere the road goes. The Bridge first. Then the places the soldiers come from. Then the places even the soldiers only talk about." ${friend_name} kicks a heel against the granary wall. "You can be the one who remembers everything. I will be the one who starts everything. It is a fair division and I have already divided it."
+
+*fake_choice
+  #"And if I want to start some things?"
+    "Then we will trade, on a schedule, like civilized people." ${friend_name} considers. "You may start one thing a month. I will supervise. It will be good for you."
+    *set friendship %+5
+  #"What if I want to stay?"
+    ${friend_name} looks at you, and for once does not argue. "Then I will write you letters," ${friend_name} says, "and they will be so interesting that you will come anyway, out of pure envy, in the end." The confidence is total and, you suspect, justified.
+    *set friendship %+5
+  #Say nothing, and watch the road until the light fails.
+    The road goes south out of the picture of the village and into the blue, where the light is going too. You sit in the fading light with your friend and your whole small world below you. You do not know it yet, but you will remember this evening for the rest of your life.
+
+Summer leans toward its end. The hay is in, the river is low and warm at the edges, and the talk at every table turns to the autumn work and the winter stores.
+
+And one evening, ${friend_name} arrives at your door with the news about the hollow oak, and the light, and the woodcutter's boy, and everything changes again.
+
+*goto hollow_setup
+
+*label harvest_home
+
+The harvest home is the village's one true feast, and it is held in the mill barn because the mill barn is the only roof in Rillford under which the whole village fits, including its grudges.
+
+Long tables. Every family's best dish in procession. The miller's ale, which is famous in three villages and feared in a fourth. Musicians who are, in daylight, a blacksmith's apprentice, a carter, and a woman who keeps geese, and who become, after dark and ale, so good that the village talks about them until the next harvest home.
+
+You have been looking forward to it since the last one — for a whole year.
+
+*page_break Take your place in the feast
+
+The feast has a geography, like everything else. The elders hold the top table, at the head of the room, where they can see everything. The dancers will take the floor by the big doors. The children's country is the hayloft ladder and the shadows under the tables, from which the entire adult world can be observed at ankle height, discussing things it would never discuss at face height.
+
+${friend_name} has established a headquarters under the top table, with a stolen meat pie, two cups of small ale obtained by methods under investigation, and a view of the whole room.
+
+"Report," ${friend_name} says, as you slide in. "The dancing has not started. Old Tam has already cried once, about the harvest, happily. The miller and your family have agreed about everything so far, which the elders say is a sign of the end of the world, or of the ale."
+
+*fake_choice
+  #Give your own report: the musicians are tuning, and the floor is being cleared.
+    "Then we have an hour of safety before the dancing takes prisoners." ${friend_name} divides the pie into two exactly equal halves. "Eat. War is coming, and it wears its best clothes and knows all the steps."
+  #Ask how the ale was obtained.
+    "Diplomacy," ${friend_name} says. "I carried two jugs for the miller's wife and was paid in the traditional currency of jug-carriers." A pause. "Also she likes me. It is a burden, being liked. It comes with ale."
+    *set friendship %+5
+  #Watch the room from under the table and memorize it whole.
+    The lamplight, the steam of the dishes, the faces of every person you have ever known, all in one room, all fed, all safe, the harvest in and the winter not yet arrived: you understand, even from under a table at nine years old, that this is what matters: everyone you know, in one room, fed and safe, with the harvest in. You memorize it on purpose, the way you memorize everything now.
+    *set erudition %+5
+
+*page_break Listen to the traveler's tale
+
+The guest of the feast, by custom, is whoever the road has delivered: this year a peddler from over the mountains with a pack of wonders and a voice like a door opening, who is fed like a prince in exchange for the only currency he trades in that the village cannot make for itself: news from elsewhere, and tales.
+
+He tells the news first, because the elders demand it in order: the king's health (better), the tax (argued), a marriage in Dragon's Bridge between two houses whose names mean nothing to you and everything to the top table, a war somewhere that is always somewhere, ending or beginning depending on the teller's politics.
+
+Then the tales, for the floor by the fire, with the children arranged like a crop: a bridge that asks a question of travelers. A king who kept a fool wiser than his council. A soldier who came home from the wars with one boot, one story, and a fortune in an unexpected place, which the peddler will not specify, because, he says, some of you will go and look for it, and he refuses to be responsible.
+
+*choice
+  #Ask him, when the tale ends, whether the soldier's fortune was gold.
+    *set honor_cunning %+5
+    The peddler looks at you over the fire with eyes that have seen a great many market squares. "Child," he says, "if it had been gold, I would say gold, and every fool in the room would remember nothing else. It was better than gold, and it fit in his head, and nobody could steal it in the night." He will not say more. The whole room groans. You think about it for days.
+    *goto harvest_dance
+  #Ask him what Dragon's Bridge is really like.
+    *set erudition %+10
+    "Big," he says. "Bigger than you are imagining. The city does not know you are there, and does not care." He describes the bridge itself, stone on stone over the river, older than the kingdom; the king's hall; the streets where every trade has its own and every language can be heard before breakfast. "Here, everyone knows your name," he says. "At the Bridge, nobody does. You start from nothing there."
+    *goto harvest_dance
+  #Ask him if he has ever seen a light in a hollow tree.
+    The room is loud, and you ask it quietly, and he hears it the way certain people hear everything. For a moment his peddler's face is entirely gone, and an older, plainer face looks at you out of it. "The world is thin in places," he says at last, just as quietly. "Everyone who walks the roads knows it. We do not stop at the thin places, child. We note them, and we walk on, and we are polite." He turns back to the fire and raises his voice for the next tale, and the moment is over.
+    *goto harvest_dance
+
+*label harvest_dance
+
+Then the musicians stop pretending to tune, the tables go back to the walls, and the dancing takes the floor and everyone on it, in order of resistance, weakest first.
+
+You dance the children's dances at the edge, where the steps are taught by being done to you by aunts. ${friend_name} dances badly, with great energy, and does not care. Your family, whichever table they hold, are in the room's warm center, and twice you catch them watching you the way adults watch children at feasts: glad, and taking a good look to remember later.
+
+*fake_choice
+  #Dance until you are dizzy and the room is a wheel.
+    The fiddler speeds, the floor speeds, the lamps make circles, and you are spun from hand to hand around the whole room. It is the purest happiness you know, and it has no words in it at all.
+  #Slip out with ${friend_name} to the barn door and cool off under the stars.
+    The night outside is cold and enormous after the barn's heat. Your breath smokes. Somewhere a horse stamps. "When we are grown," ${friend_name} says to the stars, in the tone of the treaty being amended, "we come back for this. Every year. Wherever we are. Agreed?" You agree.
+    *set friendship %+5
+  #Watch your family dancing, and fix the picture in your mind.
+    There they are, in the lamplight, in their best, among their people, with the harvest in and the year turned: you do not know why your chest aches looking at them, or why you are memorizing the exact arrangement of the light. You memorize it anyway. It is what you do now.
+
+*page_break Walk home under the harvest moon
+
+The walk home is made by lantern light and memory, in a procession of families peeling off at their doors, and the singing goes on ahead of you and behind you at once, the way it does on this one night of the year, when the whole village walks home together like one household.
+
+*goto change_start
+
+*label winter_dispatch
+
+The winter deepens, and your house settles into the shape the change has made for it, and you settle with it, learning the new shape the way you once learned the old: by living in it daily, until it fits.
+
+*fake_choice
+  #You take the winter the way your house takes it: head down, hands busy.
+    There is no speech to make about it. There is work, and you do it, and the house sees it.
+  #You take the winter angry, a little, at the size of what it asks.
+    The anger is useful if it is fed into the work and useless everywhere else, and you learn, slowly, to feed it correctly.
+  #You take the winter quietly, watching how the grown people carry it.
+    You study them the way you study everything now: for the method. How they rest without stopping. How they make themselves laugh in February, on purpose, because the house needs it.
+
+*if (family = "smith")
+  *goto winter_smith
+*if (family = "farm")
+  *goto winter_farm
+*if (family = "herb")
+  *goto winter_herb
+*if (family = "scribe")
+  *goto winter_scribe
+
+*label winter_smith
+
+By midwinter, the forge is lit again, but it is a different forge.
+
+Bram works one-handed with the tongs clamped in a holder of his own devising, and you work beside him as his second hand in truth now, not in training: holding, turning, pumping, and striking the small work yourself, under an eye that misses nothing and says less than it misses. The village, which had held its breath, begins bringing its iron again, first the small jobs, then, as the word goes around that the smith's work holds, the bigger ones.
+
+"They are not being kind," Edda says, reviewing the book. "Kindness does not pay in full and on time. They are being accurate. There is a difference, and the difference is this family's living."
+
+*page_break Strike the long nail true
+
+Your work improves with practice. The nails come straight now, mostly. The hinges are uglier than Bram's and stronger than they need to be, which Edda calls a defensible philosophy. Once, in February, a farmer from over the river examines a hinge of yours, grunts, and pays for two more, and Bram, passing with the tongs, says nothing at all, and you can tell he is proud.
+
+*fake_choice
+  #Ask your father if his hand frightens him.
+    "It frightens me at night," he says, without stopping work, "when it is only a hand. In the day it is a tool I am relearning, and tools do not frighten me." He flexes it, slowly, the way he does every hour. "Save the fear for the night, ${name}. In the day, there is work."
+  #Ask your mother if the book will balance by spring.
+    "It will balance," Edda says, "the way a boat balances: by constant small corrections, made early." She turns the page to the column that was thin, and is less thin. "We are not rich. We are afloat, and afloat is a position of strength, whatever the drowned may say."
+  #Work in silence beside your father until the light goes.
+    Two hammers, one big and one small, striking in turn beside each other. The iron cools. The day ends.
+
+*goto spring_work
+
+*label winter_farm
+
+By midwinter, everything on the farm is kept low and small: small fires, small meals, everything made to last until spring.
+
+Ansel hires out on the south road in the dead weeks, as the arithmetic demanded, and comes home with coin, with news, and once with a length of good rope that fell, he says, off a cart somewhere, and that he is not giving back. Ruth runs the farm strictly, counting everything, the way you would if it all had to last until spring. Your labor, named at the table in the autumn, is called on daily and paid in trust, in responsibility, and in the second helping, when there is one, arriving at your place without comment.
+
+The goats, who respect no economy, produce twins in the worst week of the year, at night, in the cold, and you are the one who hears them, and the one who goes out with the lantern, and the one who carries the second twin in against the cold inside your own coat.
+
+*page_break Carry the kid in against the cold
+
+It weighs almost nothing and it cries loud enough to wake the house. Its mother follows you to the byre door making threats in goat that you translate, correctly, as gratitude with conditions. By morning both twins are feeding, and Ruth, who says nothing wasted, says, "The house heard, and the house went. That is the whole of it," and puts you by the fire with the good blanket, which in that house is the highest praise there is.
+
+*fake_choice
+  #Ask your father, when he is home, if the farm will make it.
+    "The farm will make it," Ansel says. "Farms are not the fragile part. People are the fragile part, and this house's people are holding." He looks at the byre, where the twins are audible through two walls. "Also we are now rich in goats, which the tax man has not yet learned to count properly. Pray for his continued education to be slow."
+  #Ask your mother what the family would do if the debt came due all at once.
+    "It will not," Ruth says, "because debts like ours are paid in seasons, and everyone in the valley knows the seasons are not negotiable." She is mending by the fire, and her stitches are small and fast. "And if it did, we would pay it in land or labor and begin again. Beginning again is a skill, ${name}. This family has it. I hope you never need it and I intend you to have it."
+  #Sleep by the fire with the dog and the sound of the twins, and be entirely content.
+    You have perhaps an hour of this: a warm room, a fed house, and work that is waiting but not urgent. You spend the hour by the fire, and you enjoy all of it.
+
+*goto spring_work
+
+*label winter_herb
+
+By midwinter, your house has learned to run on a list and a lantern.
+
+Liora's letters come from across the river by any hand that is traveling: short, square-written, full of instructions and entirely without self-pity. The fever is being fought the way she fights everything, house by house, and the letters report it house by house: two houses clear, one house lost a grandfather, the miller's counterpart over there has begun, at last, to boil the water. Your father reads the letters aloud on his home days in a voice that he keeps level by an effort you can hear, and then the house does the next thing on the list.
+
+People still knock. You answer, the way you were taught: you give what may be given, you send for help for what may not, and you keep the fire, the pot, and the list, in that order.
+
+*page_break Answer the night knock the way you were taught
+
+It comes in the worst week, at the hour when the cold is deepest: the baker's wife, with her boy burning up in her arms and her husband behind her with the lantern, both of them apologizing to a child for waking a child, because the healer is across the river and the healer's child is what the village has.
+
+You do not be brave. You do what the list says. You put them by the fire, you cool the boy's head with cloths the way you have seen it done a hundred times, you send the baker running with a written note in your best hand to the rider who crosses at dawn, and you sit with the boy's mother and talk, steadily, about ordinary things, because a steady voice helps, and it is the help you can give.
+
+By dawn the rider has gone for Liora, the fever has eased, slowly, without drama, and the baker's wife is asleep in your mother's chair with her hand still holding yours.
+
+*fake_choice
+  #When your mother comes home two days later, give her the report in order, the way she would.
+    She listens with her bag still on her shoulder. At the end she puts the bag down, slowly, and looks at you for a long moment. "The list held," she says. "And the list-keeper." She does not embrace you; that is not her way. She checks the boy herself, nods once, and begins to unpack, and the house is whole again.
+    *set erudition %+5
+  #Ask her, that night, if the fever across the river is beaten.
+    "Beaten is a word for armies," she says. "Fevers are outlasted. We have outlasted this one in most houses." She is quiet a moment. "You outlasted your part of it here. That is not a small thing, whatever the size of the house it happened in."
+  #Say nothing about the night knock unless she asks, and let the house tell her.
+    The baker tells her, of course, at the door, in detail, with the note produced from a pocket like evidence at a trial. Liora looks at the note, and at you, over the baker's shoulder. "Good hand," she says. "Steady report. The house held." From her, as you know, that is the highest praise there is.
+
+*goto spring_work
+
+*label winter_scribe
+
+By midwinter, the scribe's house has become a school with no name and no permission, which your parents run quietly, in their own kitchen, without asking anyone's permission.
+
+It begins with two children whose parents cannot spare them in the day, arriving at dusk with their slates. It continues with four. By February there are seven children in your kitchen on the dark evenings, and Cassian hears their letters at the table while the day's pages dry, and your mother hears their reading while she mends, and the chapter's arithmetic about too few children is refuted nightly, in chalk, at your family's table, without a word being said about it anywhere official.
+
+You hear the youngest read. It was arranged in the autumn, in another life, and it turns out to be the thing you are best at in the world so far: you can hear exactly where a reader is about to stumble, the way you once heard it in yourself, and you can give them the word before they fall.
+
+*page_break Teach the miller's youngest cousin his letters
+
+His name is Petr, he is six, and he regards the letter B as a personal enemy with a long memory. You teach him the way the schoolroom never had time to: B is a door with two rooms, and the rooms have a cat in them, and the cat's name is also B, and by the end of the evening Petr is reading B wherever it hides, in a state of blood feud reversed into triumph.
+
+"That," Cassian says from the desk, without looking up, "is the whole of teaching. The rest is just the room and the books."
+
+*fake_choice
+  #Ask your father if the chapter will ever learn what happens in this kitchen.
+    "Eventually," he says. "Paper travels slowly, but it travels. One day a letter will be written about this kitchen, by someone, in some office, and it will be wrong in all its details and right in its conclusion, which is that the school exists." He sands a page. "We will let them reach the conclusion at their own speed. It is the only speed offices have."
+  #Ask your mother if she misses the schoolroom.
+    "I miss the bell," she says. "I do not miss asking permission to teach children who are standing in front of me wanting to be taught." From the kitchen comes the sound of Petr defeating the letter B in single combat. "Listen to that. That is a school. The rest was just the building."
+  #Write the evening's attendance in the record book, in your best hand, without being asked.
+    Seven names, counted twice, agreeing both times. Cassian reads the page, and his face does the thing it did at the inventory, and he signs beneath your writing as witness, and the record of the unofficial school of Rillford enters the chest with the deeds, where it will outlast everyone who ever denied it existed.
+    *set erudition %+5
+
+*goto spring_work
+
+*label oak_return
+
+You go back to the hollow oak eleven days later, because a thing like that does not stay unvisited, whatever anyone has resolved.
+
+You tell yourself it is the errand. There is always an errand; there is always some errand that takes you past the oak, or so it has begun to seem. ${friend_name}, who always seems to know what you are planning, is waiting at the field gate with two apples and the expression of a fellow conspirator who has not even been consulted and is slightly hurt about it.
+
+"You were going without me," ${friend_name} says. "I could tell by how you were not looking for me. You are a terrible liar, ${name}, except to millers, apparently, when it counts."
+
+*if (river_path = "lie")
+  The reference is delivered with enormous satisfaction. The miller debt has become, to ${friend_name}, your finest hour.
+*if (river_path = "act")
+  "Except in rivers," ${friend_name} adds. "In rivers you are adequate." From ${friend_name}, that is a compliment.
+*if (river_path = "help")
+  "Except at running," ${friend_name} adds. "At running you are a champion of the valley." From ${friend_name}, that is a compliment.
+
+*fake_choice
+  #You came to see if it would happen again. Honesty is a start.
+    "We are only looking," you say, to the field, to the tree, to whatever might be listening. "Looking is allowed. Looking is practically an errand."
+  #You came because staying away was becoming its own kind of visit.
+    Every day you did not come, you thought about coming. Today you have stopped pretending otherwise.
+  #You came because ${friend_name} would have come without you, and the treaty is the treaty.
+    Article one. We catch each other. Article two, unwritten and obvious: we do not let each other walk into strange lights alone, even in daylight, even eleven days later.
+
+*page_break Come to the oak in daylight
+
+In daylight the oak is only an oak, and that is almost disappointing, and the disappointment is almost a relief. Bees work the ivy. The hollow is full of dry leaves and one indignant bird, who leaves. If the tree has a secret, it is not showing it today.
+
+${friend_name} climbs into the hollow, because ${friend_name} is ${friend_name}, and stands there in the dark of the tree with just a face showing, and pronounces that it smells of mushrooms and old rain and nothing else at all.
+
+"Nothing," ${friend_name} says. "It is saving itself. Or it was never for the day. Or it only comes when it is wanted properly, or needed, or—" A shrug inside the tree. "It will keep. It has waited this long."
+
+*choice
+  #Put your hand flat on the inside of the hollow, and wait, and listen.
+    *set erudition %+5
+    The wood is cold and rough and entirely wood. And yet your palm, which has held a warm stone in cold ground, does not quite believe it, and you stand there a full minute in the smell of mushrooms and old rain, listening with your hand, before you take it away. Nothing happens. You take your hand away slowly. The hollow feels no emptier than before, and that itself is strange.
+    *goto oak_return_done
+  #Climb up beside ${friend_name} and be a saint in the shrine too.
+    Two faces in a hollow tree, looking out at the field, very solemn, until the solemnity breaks, as it always breaks, into the kind of laughing that has to be held in with both hands. The bird returns and leaves again in disgust. Whatever the oak is, it has now seen you laughing like fools, and there is a strange comfort in that.
+    *set friendship %+10
+    *goto oak_return_done
+  #Walk around the oak three times, slowly, looking for marks, tracks, anything.
+    *set stealth %+5
+    You find: one old horseshoe nail, black with age, at the roots. One line of cut marks on the bark, low down, weathered nearly smooth, in pairs, like the count-marks on the boundary stones and the market cross. And no tracks but yours and the goats'. You memorize the marks. Somebody cut them here, a long time ago, for a reason.
+    *goto oak_return_done
+
+*label oak_return_done
+
+*if (stone_taken)
+  That night you take the stone out of its box and hold it while the house settles, and it is warm, as it is always warm, and you think about the hollow, and how it did not feel empty. You do not try to make the stone do anything. Not yet. You are nine years old and already you have learned the first rule of such places, although nobody taught it to you: be polite, note the place, and walk on.
+*if (stone_taken = false)
+  *if (followed_light)
+    That night you think about the stone between the roots, warm in the cold ground where you left it. You could go and take it tomorrow. You could go in a year. The stone will still be there when you are ready. That thought does not frighten you anymore, which frightens you slightly.
+*if (followed_light = false)
+  That night you think about the light dimming, slowly, like a lamp turned down, and you wonder whether it will come again for you, and whether you will go closer next time. Nothing has been decided, you told yourself then. Standing at the field gate eleven days later with your friend and two apples, you understand that coming back was its own kind of answer.
+
+*page_break Go home for supper
+
+*goto soldiers
+
+*label spring_work
+
+The spring work begins before the spring does, in the last of the cold, with the whole village turning out to repair what the winter has spent: fences, roofs, the mill race, the footbridge over the river, which has lost two planks.
+
+You work where you are put, which is everywhere, because a child who has carried a household through a winter, in whatever share, is no longer assigned children's work by default. The village has quietly decided you are old enough for real work, the way it decides everything: by watching you.
+
+*page_break Mend the footbridge with everyone
+
+The footbridge gets its planks from Bram's yard, its labor from everyone, and its supervision from Old Tam, who does none of the work and all of the remembering, including which post is rotten and which stone in the footing has moved every year since before your father was born and will outmove them all.
+
+You carry, hold, fetch, and, twice, are sent down into the cold race in your bare feet to retrieve dropped tools, an honor reserved for the smallest competent person present.
+
+*fake_choice
+  #Watch how the men test the new planks before trusting them.
+    One man bounces, gently. A second man bounces, thoroughly. Then Old Tam walks across with his full weight and his full opinions, and the bridge is declared sound. You note the method: test a thing a little at a time, in front of everyone, before you trust it.
+  #Ask Old Tam how old the bridge is.
+    "Older than the road," he says. "The road goes to the Bridge, and the Bridge is old, but this bridge here was crossed by the grandfathers of grandfathers, going to market with less in their carts and more on their minds." He tests a rail. "Everything in this village is older than it looks, child. Including, on the evidence, some of the children."
+    *set erudition %+5
+  #Work without pause until the planks are done and the tools are counted.
+    Tools are counted at the end the way coins are counted: aloud, twice, because a tool in the race is a tool in the river, and a tool in the river belongs to the river, which has no use for it and will not give it back. Your count agrees both times. The village notes it and moves on.
+
+*page_break Eat the workers' dinner on the bank
+
+The dinner is bread, cheese, onions, and ale for the grown and small ale for the rest, eaten on the bank in the first real sun of the year, with the mended bridge below and the river running under it, and ${friend_name} beside you with ${f_poss} feet in the grass and a piece of cheese the size of a doorstop.
+
+"Look at it," ${friend_name} says, of the bridge, the river, the village, the year. "All mended. All ready. We did that. Well. They did that, and we were also there, carrying things, which is the same thing at our age."
+
+It is, you reflect, exactly the same thing at any age: being there, and carrying things.
+
+*goto spring_fair
+
+*label spring_fair
+
+The spring fair is held in the mill village across the river, and it is not Rillford's fair, which makes it, to every child in Rillford, approximately twice as interesting as anything at home.
+
+Your family goes over in the morning with half the village: in carts, on horses, and mostly on foot, over the mended footbridge, in a long procession, most of them carrying packed lunches. The mill village is bigger than Rillford, and louder, and its fair has things Rillford's market has never dreamed of: a wrestler taking on all comers for a silver penny, a man with a dancing dog, a fortune-teller in a tent of dyed cloth, and a stall of books — second-hand, water-marked, wonderful books, chained to the stall like dogs that might run.
+
+${friend_name} takes in the whole fair in one slow turn, looking at everything, deciding where to go first.
+
+"Plan," ${friend_name} says. "We see the wrestling. We judge the dog. We do not, under any circumstances, have our fortunes told, because my mother says paying to be told lies is a waste of a penny, and for once she and the priest agree, which frightens me more than the tent does."
+
+*page_break See the wrestling and the dog
+
+The wrestler is a mountain from the north with a voice like a millstone and a policy, announced to the crowd, of gentleness toward challengers under a certain weight, which policy he applies to the mill village's blacksmith for a full minute before laying him down like a baby in a cradle, to applause that shakes the tent poles.
+
+The dancing dog dances. It is not, by any honest measure, good dancing. It is, by the only measure that matters, dancing performed by a dog, in a hat, and the crowd's joy is total and uncomplicated, and you are in the middle of it, shouting with the rest, while ${friend_name} conducts a whispered analysis of how the trainer's signals work.
+
+*fake_choice
+  #Study the trainer's hands. The dog is watching something, and it is not the crowd.
+    A flick of two fingers for the turn, a palm for the bow. It is a language, small and exact, and the dog reads it the way you read your mother's face across a room. It is not magic. It is a language, small and exact.
+    *set erudition %+5
+  #Cheer for the blacksmith in the wrestling, loyalty to the trade of villages everywhere.
+    He loses beautifully, and rises with his dignity entirely intact and his breath entirely gone, and announces to the crowd that the mountain is welcome in his village any time, provided he registers at the forge as a natural disaster. The mountain bows to him like a courtier. It is the best moment of the fair so far.
+  #Bet ${friend_name} a copper that the dog will bow before it turns.
+    The dog turns, then bows, in the smug manner of a professional settling an argument. You pay the copper with ceremony. "Never bet against a trained animal," ${friend_name} says, pocketing it. "They have no honor, only training, and training beats honor nine times out of ten." It sounds like wisdom. It is probably the opposite. You memorize it either way, to test later.
+
+*page_break Come to the book stall
+
+The books are chained because they are valuable, and they are valuable because they are rare, and they are rare because the road to this valley is long and paper is heavy and nobody carries a book uphill for a stranger. The stallholder is an old woman with spectacles on a cord, who watches you approach closely, the way stallholders watch children near valuable things.
+
+"Look with your eyes," she says. "The chains are for hands. Eyes are free, which is more than can be said for most things worth having."
+
+*fake_choice
+  #Read the titles, one by one, sounding out the long words.
+    Histories. A bestiary. A book of roads and tolls. A romance of a king's fool. A book whose title is in a language you do not know, in letters like a fence in winter. You stand at the stall with your hands behind your back and read title after title, wanting every one of them.
+    *set erudition %+5
+  #Ask the price of the bestiary, and then sit down with the number for a while.
+    The number is a season's wages for a laborer, and the stallholder gives it to you without softening it, which you respect. "Books cost what they cost," she says. "There are not enough of them to be cheap." She lets you look at three pictures: a hart, a wolf, and a creature with the body of a horse and opinions she will not describe, because, she says, the picture is for buyers.
+  #Ask where she gets the books.
+    "Estates," she says. "When a great house falls, the library is sold before the roof is cold. Books outlive houses, child. They outlive kingdoms, if they are kept dry and out of fires and away from men with opinions about burning." She taps the chained romance. "That one has had four owners and two wars. It is not tired yet."
+
+*page_break Spend your fair penny
+
+You have, by the fair's end, exactly one penny that is yours to spend: fair money, given for the purpose, under the ancient law that fair money must not come home.
+
+You could spend it on a honey cake the size of your hand. Or a whistle shaped like a bird. Or a ribbon of the blue that changes color. Or a chance at the wrestler's apprentice, who is wrestling boys for a penny a fall and returning the penny to anyone who lasts a count of ten, which nobody has.
+
+${friend_name}, who has spent ${f_poss} penny already on a honey cake and a prophecy from the fortune-teller obtained in direct violation of the plan, watches you take your time deciding.
+
+*choice
+  #Take the fall against the wrestler's apprentice, and last as long as you can.
+    *set bold_cautious %+10
+    You last a count of seven, which the crowd counts loudly, generously, and slightly slower than honest time, and the apprentice, who is fifteen and built like a gate, sets you down with professional care and returns your penny to your hand in front of everyone. "Seven is respectable," he says. "Most last four. Come back when you are grown and we will do it properly." You walk away feeling six inches taller.
+    *goto spring_fair_done
+  #Buy the honey cake and divide it with the precision of a treaty.
+    *set friendship %+10
+    It is the best cake in the history of the valley, and both parties to the treaty sign off on this finding in honey. ${friend_name}'s half includes, by a surveying error that will never be admitted, a corner of your half. You allow the error to stand. It costs you a corner of cake, and it is worth it.
+    *goto spring_fair_done
+  #Buy the whistle shaped like a bird.
+    *set gold +0
+    It makes a sound like a bird who has opinions about music but no training, and it is, you decide within the minute, the finest thing you own. ${friend_name} demands, and receives, the rights to borrow it on feast days and emergencies, in perpetuity, in exchange for a share of the prophecy, which turns out to be: you will travel far and be known by a stone you carry. ${friend_name} laughs for a full minute. You do not laugh. You think about your pocket, and what is sometimes in it, and you say nothing at all.
+    *goto spring_fair_done
+  #Save the penny. Break the ancient law, and take it home as a beginning.
+    *set gold +1
+    ${friend_name} regards you with horror and then with slowly dawning respect. "You are either going to be very rich," ${friend_name} says, "or a priest. There is no third possibility." The penny goes into your box at home, next to a button, a feather, and a worn leather rein-knot, and among those treasures it looks like the start of something.
+    *goto spring_fair_done
+
+*label spring_fair_done
+
+The walk home is made in the long light, over the mended bridge, with the fair's noise dying behind you across the river and Rillford's quiet coming up to meet you out of the fields.
+
+You are tired in the way that means a day was fully spent. ${friend_name} walks beside you with the wooden horse, the whistle rights, the prophecy, and a smear of honey that has survived three attempts on its life.
+
+"Good fair," ${friend_name} says, in summary.
+
+"Good fair," you agree.
+
+And Rillford opens its doors ahead of you, one by one, lamplight by lamplight, the way it has done every night of your life, and you go in to supper, and the spring, and whatever is coming next.
+
+*goto closing

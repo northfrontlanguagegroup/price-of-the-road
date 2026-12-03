@@ -1,0 +1,28 @@
+*stat_chart
+  percent sword
+  percent archery
+  percent stealth
+  percent erudition
+  opposed_pair bold_cautious
+    Bold
+    Cautious
+  opposed_pair honor_cunning
+    Honor
+    Cunning
+  percent friendship
+  text gold
+
+*if (family = "smith")
+  You are the smith's child of Rillford.
+*if (family = "farm")
+  You are a farm child of the forest edge.
+*if (family = "herb")
+  You are the healer's child of Rillford.
+*if (family = "scribe")
+  You are the scribe's child by the temple.
+*if (interest != "")
+  Your strongest interest so far: ${interest}.
+*if (followed_light)
+  Something strange happened at the hollow oak, and you followed it.
+*if (stone_taken)
+  You carry a smooth black stone that no one gave you.
