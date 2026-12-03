@@ -534,10 +534,26 @@ return r;},version:'0.2.1',enabled:false};me.enabled=alive.call(me);return me;}(
         },
 
         init: function() {
-          var request = indexedDB.open(this.name);
+          // PARCHE ANTI-CUELGUE (build_web_delivery.py): la apertura de
+          // IndexedDB puede no responder nunca (WebKit, iframes,
+          // navegadores internos de apps). Va en try/catch y contra un
+          // timeout de 3 s: dbp siempre se resuelve o se rechaza, y
+          // get/set caen a su catch en vez de colgar el arranque.
+          var request;
+          try {
+            request = indexedDB.open(this.name);
+          } catch (idbOpenError) {
+            this.getStore = function (txMode, callback) {
+              return Promise.reject(idbOpenError);
+            };
+            return;
+          }
           request.onupgradeneeded = function () { return request.result.createObjectStore('PersistJS'); };
           var self = this;
-          var dbp = this.promisifyRequest(request).then(function (idb) {
+          var idbOpenTimeout = new Promise(function (resolve, reject) {
+            setTimeout(function () { reject(new Error('PersistJS: IndexedDB open timed out after 3s')); }, 3000);
+          });
+          var dbp = Promise.race([this.promisifyRequest(request), idbOpenTimeout]).then(function (idb) {
             // upgrade from localstorage
             return new Promise(function (resolve) {
               try {
@@ -2630,7 +2646,18 @@ function initStore() {
   return window.store;
 }
 function loadAndRestoreGame(slot, forcedScene, forcedStats, forcedTemps) {
+  // PARCHE ANTI-CUELGUE (build_web_delivery.py): si el almacén de
+  // guardado nunca responde, el arranque no se queda esperando pa
+  // siempre: guardia de una sola respuesta, un reintento a los 3 s y
+  // arranque fresco de respaldo a los 8 s.
+  var responded = false;
+  var retryTimer = null;
+  var fallbackTimer = null;
   function valueLoaded(ok, value) {
+    if (responded) return;
+    responded = true;
+    if (retryTimer) { clearTimeout(retryTimer); retryTimer = null; }
+    if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
     safeCall(null, function() {
       var state = null;
       if (ok && value && ""+value) {
@@ -2648,6 +2675,13 @@ function loadAndRestoreGame(slot, forcedScene, forcedStats, forcedTemps) {
   if (_global.pseudoSave && pseudoSave[slot]) return valueLoaded(true, pseudoSave[slot]);
   if (!initStore()) return restoreGame(null, forcedScene);
   window.store.get("state"+slot, valueLoaded);
+  retryTimer = setTimeout(function() {
+    if (responded) return;
+    try { window.store.get("state"+slot, valueLoaded); } catch (retryError) {}
+  }, 3000);
+  fallbackTimer = setTimeout(function() {
+    if (!responded) valueLoaded(false);
+  }, 8000);
 }
 
 function isStateValid(state) {
